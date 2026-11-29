@@ -187,7 +187,7 @@
       "status": "ok"
     },
     "market_messages.csv": {
-      "rows": 75188,
+      "rows": 75196,
       "columns": [
         "published_at",
         "category",
