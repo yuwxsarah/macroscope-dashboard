@@ -80,8 +80,8 @@
     "market": {
       "status": "partial",
       "rows": 24218,
-      "started_at": "2026-11-28T12:01:13+08:00",
-      "finished_at": "2026-11-28T12:01:35+08:00",
+      "started_at": "2026-11-29T11:06:43+08:00",
+      "finished_at": "2026-11-29T11:07:07+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 34213,
       "symbols": {
@@ -185,8 +185,8 @@
     "global_macro": {
       "status": "partial",
       "rows": 400,
-      "started_at": "2026-11-28T12:01:35+08:00",
-      "finished_at": "2026-11-28T12:02:24+08:00",
+      "started_at": "2026-11-29T11:07:07+08:00",
+      "finished_at": "2026-11-29T11:07:55+08:00",
       "latest_date": "20261125",
       "total_cached_rows": 30887,
       "source_details": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-11-28T12:02:24+08:00",
-      "finished_at": "2026-11-28T12:02:24+08:00",
+      "started_at": "2026-11-29T11:07:55+08:00",
+      "finished_at": "2026-11-29T11:07:55+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -510,7 +510,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-11-29T02:40:33+08:00",
+  "updated_at": "2026-11-29T11:08:01+08:00",
   "overall_status": "partial",
-  "last_update_mode": "evening"
+  "last_update_mode": "global"
 }
