@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 06:26:12+08:00",
+  "updated_at": "2026-12-01 07:52:44+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -111,6 +111,76 @@
     {
       "id": "auto-yicai-3f97b0b130f5f25f",
       "category": "重大新闻",
+      "title": "晓数点｜一图速览11月A股月报 四大指数11月均累计上涨，卡莱特问鼎月度最牛股，寒武纪股价重回千元，主力抛售比亚迪>> 2780 昨天 22:16",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103460924.html",
+      "published_at": "2026-12-01",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-5f75c03bdd20d566",
+      "category": "重大新闻",
+      "title": "A股国产算力链狂飙，百万级缺口待国产芯填补 “海外算力链”并非不强，但上涨节奏明显滞后。 26433 昨天 21:29",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103460847.html",
+      "published_at": "2026-12-01",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-4e2f5affbcff678a",
+      "category": "重大新闻",
+      "title": "A股放量回升，科创50指数站上60日线，跨年行情可期 业内人士认为成交额回升反映市场风险偏好恢复，放量长阳确认阶段性底部，建议投资者优先布局基本面扎实、盈利质量",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103460806.html",
+      "published_at": "2026-12-01",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-ed3ad39a7f78a63b",
+      "category": "重大新闻",
+      "title": "千只基金拟增T份额，投顾“双重收费”真要翻篇？ 首批T份额为何不是“人人有份”？优选逻辑浮出水面 4578 昨天 21:09",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103460796.html",
+      "published_at": "2026-12-01",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-7f87141b60c09637",
+      "category": "重大新闻",
+      "title": "晚间公告丨11月30日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 30587 昨天 18:19",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103460408.html",
+      "published_at": "2026-12-01",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-3f97b0b130f5f25f",
+      "category": "重大新闻",
       "title": "晓数点｜一图速览11月A股月报 四大指数11月均累计上涨，卡莱特问鼎月度最牛股，寒武纪股价重回千元，主力抛售比亚迪>> 2439 昨天 22:16",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
@@ -129,20 +199,6 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103460847.html",
-      "published_at": "2026-12-01",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-4e2f5affbcff678a",
-      "category": "重大新闻",
-      "title": "A股放量回升，科创50指数站上60日线，跨年行情可期 业内人士认为成交额回升反映市场风险偏好恢复，放量长阳确认阶段性底部，建议投资者优先布局基本面扎实、盈利质量",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103460806.html",
       "published_at": "2026-12-01",
       "symbols": [
         "A股"
@@ -1731,62 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-33ed7c720dbb0546",
-      "category": "重大新闻",
-      "title": "A股四大指数集体低开，影视院线、光刻机等板块跌幅居前 盘面上，影视院线、光刻机、半导体板块跌幅居前。 7 4268 3小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103449583.html",
-      "published_at": "2026-11-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-37dc118b72eaa8bc",
-      "category": "重大新闻",
-      "title": "盘前必读丨A股稳市新政三箭齐发；荣盛石化控股股东拟大手笔增持 机构认为，从市场底部特征来看，多项指标逐步趋近历史底部水平。 5 33377 5小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103449431.html",
-      "published_at": "2026-11-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f16673eeaf699db2",
-      "category": "重大新闻",
-      "title": "从“上个智能体”到“建体系”，公募AI布局拼到哪一步了 智能体密集上线之后，公募AI拼的是什么？ 10 6841 昨天 22:12",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103449308.html",
-      "published_at": "2026-11-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-0a96280bf4332d99",
-      "category": "重大新闻",
-      "title": "A股迎稳市组合拳，有望带来4000亿增量资金 “历次融资保证金比例调整均在市场形势关键节点出台，本次调整积极信号明确。” 10 26619 昨天 21:33",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103449343.html",
-      "published_at": "2026-11-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-01 06:26:12+08:00",
+  "last_checked_at": "2026-12-01 07:52:44+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 67774,
+    "rows": 67778,
     "covered_stocks": 5309,
     "requested_stocks": 5564,
     "failed_stocks": 255,
     "coverage_rate": 0.9542,
     "news_symbols_with_items": 5466,
-    "notice_rows": 32303,
-    "stock_news_rows": 35471,
+    "notice_rows": 32304,
+    "stock_news_rows": 35474,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
