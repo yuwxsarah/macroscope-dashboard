@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 07:52:44+08:00",
+  "updated_at": "2026-12-01 08:15:50+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -109,6 +109,76 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-83123435ec41dd58",
+      "category": "重大新闻",
+      "title": "盘前必读丨美股芯片股光通信大爆发；中石油联手宇树组建新公司 机构认为，政策带来积极预期与潜在资金，超跌板块具备反弹条件。 7分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103461082.html",
+      "published_at": "2026-12-01",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-3f97b0b130f5f25f",
+      "category": "重大新闻",
+      "title": "晓数点｜一图速览11月A股月报 四大指数11月均累计上涨，卡莱特问鼎月度最牛股，寒武纪股价重回千元，主力抛售比亚迪>> 2873 昨天 22:16",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103460924.html",
+      "published_at": "2026-12-01",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-5f75c03bdd20d566",
+      "category": "重大新闻",
+      "title": "A股国产算力链狂飙，百万级缺口待国产芯填补 “海外算力链”并非不强，但上涨节奏明显滞后。 27735 昨天 21:29",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103460847.html",
+      "published_at": "2026-12-01",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-4e2f5affbcff678a",
+      "category": "重大新闻",
+      "title": "A股放量回升，科创50指数站上60日线，跨年行情可期 业内人士认为成交额回升反映市场风险偏好恢复，放量长阳确认阶段性底部，建议投资者优先布局基本面扎实、盈利质量",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103460806.html",
+      "published_at": "2026-12-01",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-ed3ad39a7f78a63b",
+      "category": "重大新闻",
+      "title": "千只基金拟增T份额，投顾“双重收费”真要翻篇？ 首批T份额为何不是“人人有份”？优选逻辑浮出水面 4671 昨天 21:09",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103460796.html",
+      "published_at": "2026-12-01",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-3f97b0b130f5f25f",
       "category": "重大新闻",
       "title": "晓数点｜一图速览11月A股月报 四大指数11月均累计上涨，卡莱特问鼎月度最牛股，寒武纪股价重回千元，主力抛售比亚迪>> 2780 昨天 22:16",
@@ -129,20 +199,6 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103460847.html",
-      "published_at": "2026-12-01",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-4e2f5affbcff678a",
-      "category": "重大新闻",
-      "title": "A股放量回升，科创50指数站上60日线，跨年行情可期 业内人士认为成交额回升反映市场风险偏好恢复，放量长阳确认阶段性底部，建议投资者优先布局基本面扎实、盈利质量",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103460806.html",
       "published_at": "2026-12-01",
       "symbols": [
         "A股"
@@ -1731,62 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-7ac6e6db4a1962b8",
-      "category": "重大新闻",
-      "title": "首批主动ETF首日成交超80亿，投资者重选择、管理人拼能力 主动ETF是创新产品，投资者在投资时需要注意哪些关键信息？ 8484 昨天 22:07",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103451014.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-9e8de6d6e23859c1",
-      "category": "重大新闻",
-      "title": "主动ETF助力长钱入市，稳市组合拳催化A股修复 政策是此轮反弹最核心催化，但并非唯一驱动因素。 6469 昨天 21:13",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103450937.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-0c7d69a6c7853817",
-      "category": "重大新闻",
-      "title": "“老登”之争一年后，中际旭创终究没跑赢贵州茅台 四只AI千元股全部跌回茅台之下，风格的钟摆永远在摆动 7027 昨天 20:25",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103450862.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-5f7ff7374b834816",
-      "category": "重大新闻",
-      "title": "北交所“万里行”｜一财走进金钛股份：小小海绵钛，何以“上天入海” 一家主营海绵钛的企业，何以连续获评“单项冠军”敬请跟随第一财经“1科创”走进宏远股份，对话董事",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103449781.html",
-      "published_at": "2026-11-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-01 07:52:44+08:00",
+  "last_checked_at": "2026-12-01 08:15:50+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 67778,
+    "rows": 67780,
     "covered_stocks": 5309,
     "requested_stocks": 5564,
     "failed_stocks": 255,
     "coverage_rate": 0.9542,
     "news_symbols_with_items": 5466,
-    "notice_rows": 32304,
-    "stock_news_rows": 35474,
+    "notice_rows": 32307,
+    "stock_news_rows": 35473,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
