@@ -79,11 +79,11 @@
     },
     "market": {
       "status": "partial",
-      "rows": 24249,
-      "started_at": "2026-12-02T14:08:11+08:00",
-      "finished_at": "2026-12-02T14:08:32+08:00",
+      "rows": 24248,
+      "started_at": "2026-12-02T12:33:53+08:00",
+      "finished_at": "2026-12-02T12:34:15+08:00",
       "latest_date": "20261202",
-      "total_cached_rows": 34245,
+      "total_cached_rows": 34244,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -126,7 +126,7 @@
         },
         "DX-Y.NYB": {
           "status": "success",
-          "rows": 1741,
+          "rows": 1740,
           "source": "Yahoo Finance / yfinance"
         },
         "AAPL": {
@@ -180,7 +180,7 @@
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34245
+      "cached_rows": 34244
     },
     "global_macro": {
       "status": "partial",
@@ -284,8 +284,8 @@
     "valuation": {
       "status": "success",
       "rows": 9769,
-      "started_at": "2026-12-02T14:08:32+08:00",
-      "finished_at": "2026-12-02T14:09:20+08:00",
+      "started_at": "2026-12-02T12:34:15+08:00",
+      "finished_at": "2026-12-02T12:34:57+08:00",
       "latest_date": "20261201",
       "total_cached_rows": 28614,
       "indices": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-02T14:10:37+08:00",
-      "finished_at": "2026-12-02T14:10:37+08:00",
+      "started_at": "2026-12-02T12:35:58+08:00",
+      "finished_at": "2026-12-02T12:35:58+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -448,8 +448,8 @@
     "sentiment": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-02T14:09:20+08:00",
-      "finished_at": "2026-12-02T14:10:37+08:00",
+      "started_at": "2026-12-02T12:34:57+08:00",
+      "finished_at": "2026-12-02T12:35:58+08:00",
       "error": "DataFetchError(\"A股实时行情失败: 东方财富沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 新浪沪深京A股实时行情: 当前AKShare版本无此接口 | 东方财富沪深A股分市场行情: DataFetchError('数据源返回空表')\")"
     },
     "a_share_universe": {
@@ -462,8 +462,8 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261202",
-      "rows": 70594,
-      "cached_rows": 70594,
+      "rows": 70614,
+      "cached_rows": 70614,
       "covered_stocks": 5309,
       "requested_stocks": 5564,
       "failed_stocks": 255,
@@ -491,7 +491,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600700.SH: KeyError('code')；600687.SH: KeyError('code')；600767.SH: KeyError('code')"
+      "error": "600766.SH: KeyError('code')；600701.SH: KeyError('code')；600669.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -502,7 +502,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-02T14:54:29+08:00",
+  "updated_at": "2026-12-02T15:14:39+08:00",
   "overall_status": "partial",
   "last_update_mode": "close"
 }

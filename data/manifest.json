@@ -41,7 +41,7 @@
       "status": "ok"
     },
     "market.csv": {
-      "rows": 34245,
+      "rows": 34244,
       "columns": [
         "trade_date",
         "symbol",
@@ -176,7 +176,7 @@
       "status": "ok"
     },
     "a_share_universe.csv": {
-      "rows": 4957,
+      "rows": 5564,
       "columns": [
         "code",
         "exchange",
@@ -187,7 +187,7 @@
       "status": "ok"
     },
     "market_messages.csv": {
-      "rows": 70594,
+      "rows": 70614,
       "columns": [
         "published_at",
         "category",
