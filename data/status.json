@@ -79,11 +79,11 @@
     },
     "market": {
       "status": "partial",
-      "rows": 24235,
-      "started_at": "2026-12-01T19:00:13+08:00",
-      "finished_at": "2026-12-01T19:00:34+08:00",
-      "latest_date": "20261201",
-      "total_cached_rows": 34231,
+      "rows": 24248,
+      "started_at": "2026-12-02T12:33:53+08:00",
+      "finished_at": "2026-12-02T12:34:15+08:00",
+      "latest_date": "20261202",
+      "total_cached_rows": 34244,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -111,17 +111,17 @@
         },
         "^IXIC": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "^GSPC": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "^DJI": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "DX-Y.NYB": {
@@ -131,56 +131,56 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1737,
+          "rows": 1738,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1694,
+          "rows": 1695,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1694,
+          "rows": 1695,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34231
+      "cached_rows": 34244
     },
     "global_macro": {
       "status": "partial",
@@ -283,58 +283,58 @@
     },
     "valuation": {
       "status": "success",
-      "rows": 9762,
-      "started_at": "2026-12-01T08:03:06+08:00",
-      "finished_at": "2026-12-01T08:03:47+08:00",
-      "latest_date": "20261130",
-      "total_cached_rows": 28607,
+      "rows": 9769,
+      "started_at": "2026-12-02T12:34:15+08:00",
+      "finished_at": "2026-12-02T12:34:57+08:00",
+      "latest_date": "20261201",
+      "total_cached_rows": 28614,
       "indices": {
         "000001.SH": {
           "status": "success",
-          "rows": 2405,
+          "rows": 2406,
           "source": "东方财富估值分析公开接口"
         },
         "399001.SZ": {
           "status": "success",
-          "rows": 2405,
+          "rows": 2406,
           "source": "东方财富估值分析公开接口"
         },
         "399006.SZ": {
           "status": "success",
-          "rows": 2405,
+          "rows": 2406,
           "source": "东方财富估值分析公开接口"
         },
         "000688.SH": {
           "status": "success",
-          "rows": 1785,
+          "rows": 1786,
           "source": "东方财富估值分析公开接口"
         },
         "000016.SH": {
           "status": "success",
-          "rows": 263,
+          "rows": 264,
           "source": "乐咕乐股 / AKShare"
         },
         "000300.SH": {
           "status": "success",
-          "rows": 260,
+          "rows": 261,
           "source": "乐咕乐股 / AKShare"
         },
         "000905.SH": {
           "status": "success",
-          "rows": 239,
+          "rows": 240,
           "source": "乐咕乐股 / AKShare"
         }
       },
       "latest_by_index": {
-        "000001.SH": "20261130",
-        "399001.SZ": "20261130",
-        "399006.SZ": "20261130",
-        "000688.SH": "20261130",
-        "000016.SH": "20261130",
-        "000300.SH": "20261130",
-        "000905.SH": "20261130"
+        "000001.SH": "20261201",
+        "399001.SZ": "20261201",
+        "399006.SZ": "20261201",
+        "000688.SH": "20261201",
+        "000016.SH": "20261201",
+        "000300.SH": "20261201",
+        "000905.SH": "20261201"
       },
-      "cached_rows": 28607
+      "cached_rows": 28614
     },
     "crowding": {
       "status": "success",
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-01T19:01:22+08:00",
-      "finished_at": "2026-12-01T19:01:22+08:00",
+      "started_at": "2026-12-02T12:35:58+08:00",
+      "finished_at": "2026-12-02T12:35:58+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -446,14 +446,11 @@
       "cached_rows": 300
     },
     "sentiment": {
-      "status": "partial",
+      "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-02T05:55:14+08:00",
-      "finished_at": "2026-12-02T05:55:14+08:00",
-      "latest_date": "20261127",
-      "total_cached_rows": 63,
-      "skipped": true,
-      "note": "非A股交易时段，继续展示上一次成功快照。"
+      "started_at": "2026-12-02T12:34:57+08:00",
+      "finished_at": "2026-12-02T12:35:58+08:00",
+      "error": "DataFetchError(\"A股实时行情失败: 东方财富沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 新浪沪深京A股实时行情: 当前AKShare版本无此接口 | 东方财富沪深A股分市场行情: DataFetchError('数据源返回空表')\")"
     },
     "a_share_universe": {
       "status": "success",
@@ -464,9 +461,9 @@
     },
     "messages": {
       "status": "partial",
-      "latest_date": "20261201",
-      "rows": 69007,
-      "cached_rows": 69007,
+      "latest_date": "20261202",
+      "rows": 69020,
+      "cached_rows": 69020,
       "covered_stocks": 5309,
       "requested_stocks": 5564,
       "failed_stocks": 255,
@@ -494,7 +491,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600677.SH: KeyError('code')；600656.SH: KeyError('code')；600806.SH: KeyError('code')"
+      "error": "600700.SH: KeyError('code')；600670.SH: KeyError('code')；600677.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -505,7 +502,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-02T05:55:21+08:00",
+  "updated_at": "2026-12-02T12:58:12+08:00",
   "overall_status": "partial",
-  "last_update_mode": "snapshot"
+  "last_update_mode": "close"
 }
