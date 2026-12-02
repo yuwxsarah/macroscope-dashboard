@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 12:56:07+08:00",
+  "updated_at": "2026-12-02 14:29:08+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -111,6 +111,76 @@
     {
       "id": "auto-yicai-4de04551d580264e",
       "category": "重大新闻",
+      "title": "晓数点丨券商12月金股出炉，涉及医药、消费等领域 药明康德最受机构青睐，入围了8家券商的推荐名单。 672 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103464025.html",
+      "published_at": "2026-12-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-bb2e9187b17277a7",
+      "category": "重大新闻",
+      "title": "A股四大指数集体高开，半导体、光刻机等板块涨幅居前 市场逾2900股上涨。 10 3214 4小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103463611.html",
+      "published_at": "2026-12-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-7151f0629b10a633",
+      "category": "重大新闻",
+      "title": "盘前必读丨美股收涨芯片股全线拉升；华勤技术拟募资投建AI算力项目 机构认为，大盘进入快涨后震荡阶段，沪指3600-3700点区间整理。 6 20171 6小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103463423.html",
+      "published_at": "2026-12-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-f16a58cdeeaf2d87",
+      "category": "重大新闻",
+      "title": "四家券商拟出资超50亿加码股权投资，后续投资策略如何分化 在分析师看来，券商的股权投资业务的策略，正在分化为“概率生意”与“认知生意”两类，但其最终收益都与头部",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103463207.html",
+      "published_at": "2026-12-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d4e0a02aace87ef7",
+      "category": "重大新闻",
+      "title": "高位科技“妖股”批量跌停，短线资金博弈情绪降温 \"概念傍身\" 是共同特征，市场赋予的概念标签与公司公告披露的实际业务之间存在明显落差。 20915 昨天 21:",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103463208.html",
+      "published_at": "2026-12-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-4de04551d580264e",
+      "category": "重大新闻",
       "title": "晓数点丨券商12月金股出炉，涉及医药、消费等领域 药明康德最受机构青睐，入围了8家券商的推荐名单。 362 34分钟前",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
@@ -143,20 +213,6 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103463423.html",
-      "published_at": "2026-12-02",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f16a58cdeeaf2d87",
-      "category": "重大新闻",
-      "title": "四家券商拟出资超50亿加码股权投资，后续投资策略如何分化 在分析师看来，券商的股权投资业务的策略，正在分化为“概率生意”与“认知生意”两类，但其最终收益都与头部",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103463207.html",
       "published_at": "2026-12-02",
       "symbols": [
         "A股"
@@ -1731,62 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-4cf7b6914cf83770",
-      "category": "重大新闻",
-      "title": "黄金急跌引发 “抄底热”，机构提示底部未现 尽管金价回调激发了实物消费市场的抢购热潮，但机构一致警示当前反弹仅为技术性修复而非趋势反转，投资者需警惕美联储加息预",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103450907.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-9e8de6d6e23859c1",
-      "category": "重大新闻",
-      "title": "主动ETF助力长钱入市，稳市组合拳催化A股修复 政策是此轮反弹最核心催化，但并非唯一驱动因素。 8887 昨天 21:13",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103450937.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-0c7d69a6c7853817",
-      "category": "重大新闻",
-      "title": "“老登”之争一年后，中际旭创终究没跑赢贵州茅台 四只AI千元股全部跌回茅台之下，风格的钟摆永远在摆动 9910 昨天 20:25",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103450862.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f349ca1e1c648bc7",
-      "category": "重大新闻",
-      "title": "机构研判：三项稳市举措“减震”，AI投资从“讲故事”步入“算账”阶段 “交易政策是减震器，不是上涨的发动机。”他表示，后续市场真正企稳，还需要盈利修复、居民风险",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103450765.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,16 +1836,16 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-02 12:56:07+08:00",
+  "last_checked_at": "2026-12-02 14:29:08+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 69020,
+    "rows": 70594,
     "covered_stocks": 5309,
     "requested_stocks": 5564,
     "failed_stocks": 255,
     "coverage_rate": 0.9542,
-    "news_symbols_with_items": 5470,
-    "notice_rows": 32726,
+    "news_symbols_with_items": 5478,
+    "notice_rows": 34300,
     "stock_news_rows": 36294,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
