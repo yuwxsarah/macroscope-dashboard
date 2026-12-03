@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 03:45:27+08:00",
+  "updated_at": "2026-12-03 17:30:37+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -108,6 +108,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-6afc2c9ef6bde135",
+      "category": "重大新闻",
+      "title": "加仓 455 20分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103466637.html",
+      "published_at": "2026-12-03",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-17392eb7f725ffd2",
+      "category": "重大新闻",
+      "title": "连板股追踪丨A股今日共92只个股涨停 常山北明6连板 网络安全板块格尔软件、山石网科2连板。一图速览今日连板股>> 3090 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103466401.html",
+      "published_at": "2026-12-03",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-264a5e5f4824ffc4",
+      "category": "重大新闻",
+      "title": "收盘｜沪指跌0.1% 化工股爆发 沪深两市成交额1.63万亿，较上一个交易日缩量1900亿。 3927 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103466365.html",
+      "published_at": "2026-12-03",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-87d1cd7a0974d5ae",
+      "category": "重大新闻",
+      "title": "A股四大指数集体低开，教育、化工等板块涨幅居前 盘面上，元件、稀土永磁、CPO板块走低。 6 6748 7小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103465562.html",
+      "published_at": "2026-12-03",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-04acaa28cebb8d1e",
+      "category": "重大新闻",
+      "title": "盘前必读丨新央企中国特种化工集团组建；富时罗素中国指数系列调整 机构认为，稳市信号提振信心，震荡修复值得期待。 7 33966 9小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103465356.html",
+      "published_at": "2026-12-03",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-2f9cd3f3116eca5e",
       "category": "重大新闻",
@@ -1717,76 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-c6f0cb3e75c28f4a",
-      "category": "重大新闻",
-      "title": "全球风险偏好回升，AI进入“算细账”时刻 市场分析人士认为，后市主线仍在AI，但逻辑正从资本开支扩张转向回报、融资与执行能力。 7058 昨天 21:19",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103452743.html",
-      "published_at": "2026-11-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-d8bc13ad21263309",
-      "category": "重大新闻",
-      "title": "A股光模块冲高回落，产业链确定性是否修复仍待验证 人事变动并未带来新的AI基建的技术、需求或产品迭代 3555 昨天 20:35",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103452664.html",
-      "published_at": "2026-11-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-6105eacf3197bcb4",
-      "category": "重大新闻",
-      "title": "英伟达杠杆产品一夜变脸，多空资金胜负互换 时差、杠杆与情绪：谁在决定英伟达产品的价格？ 7120 昨天 20:16",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103452634.html",
-      "published_at": "2026-11-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-1b76dc27f8c631fb",
-      "category": "重大新闻",
-      "title": "晚间公告丨11月24日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 37128 昨天 19:08",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103452500.html",
-      "published_at": "2026-11-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-c6f0cb3e75c28f4a",
-      "category": "重大新闻",
-      "title": "全球风险偏好回升，AI进入“算细账”时刻 市场分析人士认为，后市主线仍在AI，但逻辑正从资本开支扩张转向回报、融资与执行能力。 6779 昨天 21:19",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103452743.html",
-      "published_at": "2026-11-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-03 03:45:27+08:00",
+  "last_checked_at": "2026-12-03 17:30:37+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 71554,
+    "rows": 72153,
     "covered_stocks": 5309,
     "requested_stocks": 5564,
     "failed_stocks": 255,
     "coverage_rate": 0.9542,
-    "news_symbols_with_items": 5478,
-    "notice_rows": 35332,
-    "stock_news_rows": 36222,
+    "news_symbols_with_items": 5481,
+    "notice_rows": 35366,
+    "stock_news_rows": 36787,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
