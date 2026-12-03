@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 175,
-      "started_at": "2026-12-03T08:21:55+08:00",
-      "finished_at": "2026-12-03T08:22:13+08:00",
+      "started_at": "2026-12-03T20:52:21+08:00",
+      "finished_at": "2026-12-03T20:52:55+08:00",
       "latest_date": "202610",
       "total_cached_rows": 175,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 62,
-      "started_at": "2026-12-03T08:22:13+08:00",
-      "finished_at": "2026-12-03T08:22:14+08:00",
+      "started_at": "2026-12-03T20:52:55+08:00",
+      "finished_at": "2026-12-03T20:52:56+08:00",
       "latest_date": "20261202",
       "total_cached_rows": 5069,
       "source_details": {
@@ -438,8 +438,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-02T16:53:36+08:00",
-      "finished_at": "2026-12-02T16:54:39+08:00",
+      "started_at": "2026-12-03T20:52:56+08:00",
+      "finished_at": "2026-12-03T20:53:00+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -462,12 +462,12 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261203",
-      "rows": 72500,
-      "cached_rows": 72500,
-      "covered_stocks": 5309,
+      "rows": 69675,
+      "cached_rows": 69675,
+      "covered_stocks": 5308,
       "requested_stocks": 5564,
-      "failed_stocks": 255,
-      "coverage_rate": 0.9542,
+      "failed_stocks": 256,
+      "coverage_rate": 0.954,
       "failed_symbols_sample": [
         "000003.SZ",
         "000005.SZ",
@@ -491,7 +491,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600723.SH: KeyError('code')；600709.SH: KeyError('code')；600659.SH: KeyError('code')"
+      "error": "600670.SH: KeyError('code')；600669.SH: KeyError('code')；600680.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -502,7 +502,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-03T19:29:30+08:00",
+  "updated_at": "2026-12-03T21:17:11+08:00",
   "overall_status": "partial",
-  "last_update_mode": "close"
+  "last_update_mode": "evening"
 }
