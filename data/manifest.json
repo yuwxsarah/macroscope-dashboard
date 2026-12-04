@@ -176,7 +176,7 @@
       "status": "ok"
     },
     "a_share_universe.csv": {
-      "rows": 5564,
+      "rows": 5565,
       "columns": [
         "code",
         "exchange",
@@ -187,7 +187,7 @@
       "status": "ok"
     },
     "market_messages.csv": {
-      "rows": 72235,
+      "rows": 72232,
       "columns": [
         "published_at",
         "category",
