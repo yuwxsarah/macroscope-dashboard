@@ -80,8 +80,8 @@
     "market": {
       "status": "partial",
       "rows": 24286,
-      "started_at": "2026-12-05T00:00:23+08:00",
-      "finished_at": "2026-12-05T00:00:46+08:00",
+      "started_at": "2026-12-05T01:25:19+08:00",
+      "finished_at": "2026-12-05T01:25:41+08:00",
       "latest_date": "20261204",
       "total_cached_rows": 34284,
       "symbols": {
@@ -284,8 +284,8 @@
     "valuation": {
       "status": "success",
       "rows": 9781,
-      "started_at": "2026-12-05T00:00:46+08:00",
-      "finished_at": "2026-12-05T00:01:31+08:00",
+      "started_at": "2026-12-05T01:25:41+08:00",
+      "finished_at": "2026-12-05T01:26:28+08:00",
       "latest_date": "20261204",
       "total_cached_rows": 28635,
       "indices": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-05T00:01:31+08:00",
-      "finished_at": "2026-12-05T00:01:31+08:00",
+      "started_at": "2026-12-05T01:26:28+08:00",
+      "finished_at": "2026-12-05T01:26:28+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -448,8 +448,8 @@
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-05T00:01:31+08:00",
-      "finished_at": "2026-12-05T00:01:31+08:00",
+      "started_at": "2026-12-05T01:26:28+08:00",
+      "finished_at": "2026-12-05T01:26:28+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 63,
       "skipped": true,
@@ -465,8 +465,8 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261205",
-      "rows": 69314,
-      "cached_rows": 69314,
+      "rows": 70845,
+      "cached_rows": 70845,
       "covered_stocks": 5310,
       "requested_stocks": 5564,
       "failed_stocks": 254,
@@ -494,7 +494,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600677.SH: KeyError('code')；600659.SH: KeyError('code')；600670.SH: KeyError('code')"
+      "error": "600670.SH: KeyError('code')；600700.SH: KeyError('code')；600672.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -505,7 +505,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-05T00:30:40+08:00",
+  "updated_at": "2026-12-05T01:45:15+08:00",
   "overall_status": "partial",
   "last_update_mode": "close"
 }
