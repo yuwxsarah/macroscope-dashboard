@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 07:19:18+08:00",
+  "updated_at": "2026-12-04 20:47:51+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -108,6 +108,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-fd4287a0c0a838b6",
+      "category": "重大新闻",
+      "title": "纳斯达克交易所开启“加时赛”，对A股、港股影响几何？ 在分析师看来，交易所通过延长交易时段覆盖更多时区、增加交易和清算收入、吸引国际订单，本质上是全球流动性争夺",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103468826.html",
+      "published_at": "2026-12-04",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-27eee97b258695c2",
+      "category": "重大新闻",
+      "title": "证监会明确“老鼠仓”最新处罚标准，趋同交易金额超2亿将被重罚 利用未公开信息交易违反资本市场“三公”原则，严重破坏市场交易秩序，侵蚀投资者利益，历来是证监会的重",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103468787.html",
+      "published_at": "2026-12-04",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-6db50872bc912704",
+      "category": "重大新闻",
+      "title": "2026第一财经金融价值标杆“年度股权投资机构”揭晓 红杉中国、深创投、中信金石、元禾璞华、合肥产投集团、IDG资本、基石资本、同创伟业、源码资本、正心谷资本获",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103468821.html",
+      "published_at": "2026-12-04",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-bd235638addf6e5c",
+      "category": "重大新闻",
+      "title": "“2026第一财经金融价值标杆·年度投行服务机构”揭晓 根据评选，中信证券、中金公司、国泰海通、华泰联合、中信建投证券、申万宏源承销保荐、招商证券、中泰证券、东",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103468820.html",
+      "published_at": "2026-12-04",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-0e4300c870c4cbd8",
+      "category": "重大新闻",
+      "title": "内幕交易最新处罚标准公布！成交额超2000万将被从重处罚 进一步规范证券市场内幕交易案件行政处罚工作，更加精准、有力惩治内幕交易违法行为。 6686 1小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103468717.html",
+      "published_at": "2026-12-04",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-1c9f8e8b0c90b145",
       "category": "重大新闻",
@@ -1717,76 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-76d10d22d89ebadd",
-      "category": "重大新闻",
-      "title": "恒生科指反弹近3%，成交未同步放量｜市场观察 12月将迎来成分股变更，纳斯达克延长交易时间的挑战。 1447 43分钟前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103455186.html",
-      "published_at": "2026-11-26",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f5b51d97a8b0866c",
-      "category": "重大新闻",
-      "title": "A股四大指数集体高开，珠免集团、山鹰国际复牌一字涨停 市场逾4400股上涨。 9 3834 5小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103454772.html",
-      "published_at": "2026-11-26",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-9b4c3071efccb7e8",
-      "category": "重大新闻",
-      "title": "盘前必读丨美股上演“过山车”；保利发展拟发不超200亿公司债券 机构认为，指数C浪末端磨底，耐心等转势信号。 5 27456 6小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103454581.html",
-      "published_at": "2026-11-26",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-6389ebee90df95eb",
-      "category": "重大新闻",
-      "title": "从2元跌到2毛，网红私募产品暗藏风险多 如果投资决策高度集中于一人，基金经理想加仓、加杠杆或调整止损安排时，谁能提出异议、谁有权否决，就成了需要追问的问题。 3",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103454269.html",
-      "published_at": "2026-11-26",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-048cf3edf2c6b15b",
-      "category": "重大新闻",
-      "title": "亚太市场抛压延续，修复仍需更多信号验证 受科技股信心摇摆、美联储加息预期升温及游资持续撤离等多重因素叠加影响，亚太市场特别是日韩半导体板块遭遇系统性重定价与大幅",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103454352.html",
-      "published_at": "2026-11-26",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-04 07:19:18+08:00",
+  "last_checked_at": "2026-12-04 20:47:51+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 71393,
+    "rows": 64197,
     "covered_stocks": 5309,
     "requested_stocks": 5564,
     "failed_stocks": 255,
     "coverage_rate": 0.9542,
-    "news_symbols_with_items": 5480,
-    "notice_rows": 35144,
-    "stock_news_rows": 36249,
+    "news_symbols_with_items": 5460,
+    "notice_rows": 27524,
+    "stock_news_rows": 36673,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
