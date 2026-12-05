@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 03:56:58+08:00",
+  "updated_at": "2026-12-05 13:54:15+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -111,7 +111,7 @@
     {
       "id": "auto-yicai-d2f4735273d2f73f",
       "category": "重大新闻",
-      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 2501",
+      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 5 65",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103468876.html",
@@ -125,7 +125,7 @@
     {
       "id": "auto-yicai-fd4287a0c0a838b6",
       "category": "重大新闻",
-      "title": "纳斯达克交易所开启“加时赛”，对A股、港股影响几何？ 在分析师看来，交易所通过延长交易时段覆盖更多时区、增加交易和清算收入、吸引国际订单，本质上是全球流动性争夺",
+      "title": "纳斯达克周日开启23小时交易制，港股紧急跟进，如何影响A股？ 在分析师看来，交易所通过延长交易时段覆盖更多时区、增加交易和清算收入、吸引国际订单，本质上是全球流",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103468826.html",
@@ -171,6 +171,34 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103468820.html",
+      "published_at": "2026-12-05",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d2f4735273d2f73f",
+      "category": "重大新闻",
+      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 2501",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103468876.html",
+      "published_at": "2026-12-05",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-fd4287a0c0a838b6",
+      "category": "重大新闻",
+      "title": "纳斯达克交易所开启“加时赛”，对A股、港股影响几何？ 在分析师看来，交易所通过延长交易时段覆盖更多时区、增加交易和清算收入、吸引国际订单，本质上是全球流动性争夺",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103468826.html",
       "published_at": "2026-12-05",
       "symbols": [
         "A股"
@@ -1759,34 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-31f36c1f5c14d4bd",
-      "category": "重大新闻",
-      "title": "晚间公告丨11月26日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 24883 昨天 19:11",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103455802.html",
-      "published_at": "2026-11-27",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-804f4f24f608b752",
-      "category": "重大新闻",
-      "title": "融资保证金比例下调倒计时，券商陆续启动调整 近期，监管部门发布一揽子稳市举措，调整融资保证金比例是举措之一。 4981 昨天 21:01",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103455917.html",
-      "published_at": "2026-11-27",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-05 03:56:58+08:00",
+  "last_checked_at": "2026-12-05 13:54:15+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 72232,
-    "covered_stocks": 5310,
-    "requested_stocks": 5564,
+    "rows": 69261,
+    "covered_stocks": 5311,
+    "requested_stocks": 5565,
     "failed_stocks": 254,
-    "coverage_rate": 0.9543,
-    "news_symbols_with_items": 5485,
-    "notice_rows": 36145,
-    "stock_news_rows": 36087,
+    "coverage_rate": 0.9544,
+    "news_symbols_with_items": 5470,
+    "notice_rows": 33155,
+    "stock_news_rows": 36106,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
