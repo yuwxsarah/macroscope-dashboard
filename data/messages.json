@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 03:10:14+08:00",
+  "updated_at": "2026-12-06 13:31:02+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -109,9 +109,23 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-63403b5c9c555501",
+      "category": "重大新闻",
+      "title": "下周关注丨纳斯达克交易所将延长交易时间，这些投资机会最靠谱 纳斯达克交易所将延长交易时间；11月CPI、PPI数据将公布；美联储将公布利率决议…… 27208 ",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103469563.html",
+      "published_at": "2026-12-06",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-d2f4735273d2f73f",
       "category": "重大新闻",
-      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 5 78",
+      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 5 89",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103468876.html",
@@ -157,6 +171,20 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103468821.html",
+      "published_at": "2026-12-06",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d2f4735273d2f73f",
+      "category": "重大新闻",
+      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 5 78",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103468876.html",
       "published_at": "2026-12-06",
       "symbols": [
         "A股"
@@ -1759,34 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-a32f8b1c2a5c4f72",
-      "category": "重大新闻",
-      "title": "让标尺更长，让成长更久：“未来20·中国A股上市公司成长力调研”终评会举办 2687 昨天 20:01",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103455886.html",
-      "published_at": "2026-11-27",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-31f36c1f5c14d4bd",
-      "category": "重大新闻",
-      "title": "晚间公告丨11月26日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 24914 昨天 19:11",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103455802.html",
-      "published_at": "2026-11-27",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-06 03:10:14+08:00",
+  "last_checked_at": "2026-12-06 13:31:02+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 70532,
+    "rows": 69048,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
-    "news_symbols_with_items": 5474,
-    "notice_rows": 35066,
-    "stock_news_rows": 35466,
+    "news_symbols_with_items": 5470,
+    "notice_rows": 33568,
+    "stock_news_rows": 35480,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
