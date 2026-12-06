@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 13:31:02+08:00",
+  "updated_at": "2026-12-07 03:05:28+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -108,6 +108,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-4d506e9a179af6b4",
+      "category": "重大新闻",
+      "title": "A股“稳市一周”哪些事项落地？资金进场、监管升级 “稳市一周”，具体有哪些事项落地？第一财经记者12月6日获得数据显示，股票型ETF净申购持续增加，场内融资买入",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103469843.html",
+      "published_at": "2026-12-07",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-98d3ae3c422334d5",
+      "category": "重大新闻",
+      "title": "加密市场遭遇信任冲击，黄金暂接避险资金重回3800美元 密码学风险扰动引发的加密资产抛售，但还不足以把黄金推上新一轮趋势。 黄金观察 5694 昨天 20:52",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103469829.html",
+      "published_at": "2026-12-07",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-ea034e03ca6bdfe7",
+      "category": "重大新闻",
+      "title": "溢价收购光芯片亏损资产，豪威集团被问询是否利益输送 问询函围绕标的持续亏损、短期估值大幅攀升、是否存在潜在利益输送、约58亿元商誉未设减值补偿等提出五方面补充披",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103469805.html",
+      "published_at": "2026-12-07",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-4a5bcaf2726f6e92",
+      "category": "重大新闻",
+      "title": "违规占用资金较峰值降98%！证监会：将保持整治违规占用担保高压态势 证监会称，下一步还将保持整治违规占用担保高压态势。 8360 昨天 19:41",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103469783.html",
+      "published_at": "2026-12-07",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-a70a4529a160f711",
+      "category": "重大新闻",
+      "title": "创投争先布局未来产业，“00后”开始上牌桌 新技术越来越受关注，创投机构在人员配置、业务布局等方面也随之调整。 2594 昨天 19:01",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103469775.html",
+      "published_at": "2026-12-07",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-63403b5c9c555501",
       "category": "重大新闻",
@@ -1717,76 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-a37ae0380622e1e9",
-      "category": "重大新闻",
-      "title": "北交所“万里行”｜一财对话杰理科技：坚持技术自研，发力端侧AI 国产芯片产业正在迈向高质量发展期，杰理科技如何在行业竞争中实现突围？敬请跟随第一财经“1科创”调",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103456787.html",
-      "published_at": "2026-11-27",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-c513e815caae04db",
-      "category": "重大新闻",
-      "title": "新三板“万里行”｜一财走进鼎材科技：构建材料专利优势，AI赋能研发生产 一家主营OLED有机发光材料及光刻胶材料的科技企业，如何专精特新“小巨人”？敬请跟随第一",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103456622.html",
-      "published_at": "2026-11-27",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-804f4f24f608b752",
-      "category": "重大新闻",
-      "title": "融资保证金比例下调倒计时，券商陆续启动调整 近期，监管部门发布一揽子稳市举措，调整融资保证金比例是举措之一。 5477 昨天 21:01",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103455917.html",
-      "published_at": "2026-11-27",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-942d09a5c48e3027",
-      "category": "重大新闻",
-      "title": "透视A股并购“爆雷”：大多栽在业绩对赌，风险埋在交割之后 业绩对赌未完成及补偿履行问题、交割后财务造假、标的公司失控、交割前披露问题、其他合同纠纷或违规情形，这",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103455951.html",
-      "published_at": "2026-11-27",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-b8621dfeb6c0cfa8",
-      "category": "重大新闻",
-      "title": "弱现实压制，锂价与锂电股同步创新低 宁德时代再创阶段新低，远期供给预期主导板块定价。 3276 昨天 20:55",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103455936.html",
-      "published_at": "2026-11-27",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-06 13:31:02+08:00",
+  "last_checked_at": "2026-12-07 03:05:28+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 69048,
+    "rows": 68641,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
-    "news_symbols_with_items": 5470,
-    "notice_rows": 33568,
-    "stock_news_rows": 35480,
+    "news_symbols_with_items": 5464,
+    "notice_rows": 33892,
+    "stock_news_rows": 34749,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
