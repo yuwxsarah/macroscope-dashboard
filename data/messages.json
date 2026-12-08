@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 08:43:37+08:00",
+  "updated_at": "2026-12-08 17:34:41+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -108,6 +108,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-545612efdf203336",
+      "category": "重大新闻",
+      "title": "减仓率超加仓率 362 21分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103473238.html",
+      "published_at": "2026-12-08",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-86f2a02f47009cf2",
+      "category": "重大新闻",
+      "title": "连板股追踪丨A股今日共111只个股涨停 这只量子科技概念股4连板 人形机器人概念股夏厦精密2连板。一图速览今日连板股>> 2067 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103473016.html",
+      "published_at": "2026-12-08",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-893fea715577b363",
+      "category": "重大新闻",
+      "title": "收盘｜沪指涨1.08% 军工股走强 全市场超5200只个股上涨，超百股涨停。 7802 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103472999.html",
+      "published_at": "2026-12-08",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-2f23b8598e30f172",
+      "category": "重大新闻",
+      "title": "港交所联手上金所推黄金期货，新品种价值何在？专家解读来了 港交所将与上海黄金交易所合作推出以人民币计价、实物交割的黄金期货合约。 7 11491 3小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103472826.html",
+      "published_at": "2026-12-08",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-db9847a4c6f47000",
+      "category": "重大新闻",
+      "title": "A股四大指数集体低开，大消费板块逆势活跃 市场逾2400股上涨。 9 5012 8小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103472089.html",
+      "published_at": "2026-12-08",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-9925085bae1fa604",
       "category": "重大新闻",
@@ -1717,76 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-96e9edfc1d69831a",
-      "category": "重大新闻",
-      "title": "新华时评丨稳市场才能更好稳预期强信心 稳住市场，就是稳住预期，对巩固经济稳中向好态势意义重大。 4950 4小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103459107.html",
-      "published_at": "2026-11-30",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-d0cc395ea503c9fc",
-      "category": "重大新闻",
-      "title": "盘前必读丨央行发布2026年金融稳定报告；A股重要调整今起实施 机构认为，跨年行情值得期待，优先关注科技成长板块机会。 8 38027 5小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103459063.html",
-      "published_at": "2026-11-30",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-30bdbfbdd66896a8",
-      "category": "重大新闻",
-      "title": "AI加速新材料研发，如何从单点创新走向产业协同 AI 加速新材料研发并实现产业化，关键在于跨越数据治理、实验验证及生态协作等多重关口。 5 16172 昨天 2",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103459000.html",
-      "published_at": "2026-11-30",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-30bdbfbdd66896a8",
-      "category": "重大新闻",
-      "title": "AI加速新材料研发，如何从单点创新走向产业协同 AI 加速新材料研发并实现产业化，关键在于跨越数据治理、实验验证及生态协作等多重关口。 2873 昨天 22:1",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103459000.html",
-      "published_at": "2026-11-30",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-740616377c23c783",
-      "category": "重大新闻",
-      "title": "首周业绩热度双线分化，主动ETF每日“明牌”亮出哪些线索 当主动投资褪去“黑箱”外衣，“PCF清单”并不等于答案 2749 昨天 20:02",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103458960.html",
-      "published_at": "2026-11-30",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-08 08:43:37+08:00",
+  "last_checked_at": "2026-12-08 17:34:41+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 70236,
+    "rows": 70915,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
-    "news_symbols_with_items": 5477,
-    "notice_rows": 34740,
-    "stock_news_rows": 35496,
+    "news_symbols_with_items": 5483,
+    "notice_rows": 34775,
+    "stock_news_rows": 36147,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
