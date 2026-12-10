@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 175,
-      "started_at": "2026-12-10T09:06:18+08:00",
-      "finished_at": "2026-12-10T09:06:43+08:00",
+      "started_at": "2026-12-10T09:26:27+08:00",
+      "finished_at": "2026-12-10T09:26:50+08:00",
       "latest_date": "202610",
       "total_cached_rows": 175,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 62,
-      "started_at": "2026-12-10T09:06:43+08:00",
-      "finished_at": "2026-12-10T09:06:44+08:00",
+      "started_at": "2026-12-10T09:26:50+08:00",
+      "finished_at": "2026-12-10T09:26:51+08:00",
       "latest_date": "20261209",
       "total_cached_rows": 5074,
       "source_details": {
@@ -79,11 +79,11 @@
     },
     "market": {
       "status": "partial",
-      "rows": 24330,
-      "started_at": "2026-12-10T06:30:51+08:00",
-      "finished_at": "2026-12-10T06:31:12+08:00",
-      "latest_date": "20261209",
-      "total_cached_rows": 34327,
+      "rows": 24324,
+      "started_at": "2026-12-10T09:26:51+08:00",
+      "finished_at": "2026-12-10T09:27:13+08:00",
+      "latest_date": "20261210",
+      "total_cached_rows": 34329,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -131,69 +131,69 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1744,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1744,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1744,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1744,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1744,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1744,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1744,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1744,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1700,
+          "rows": 1701,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1700,
+          "rows": 1701,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34327
+      "cached_rows": 34329
     },
     "global_macro": {
       "status": "partial",
       "rows": 401,
-      "started_at": "2026-12-09T14:51:55+08:00",
-      "finished_at": "2026-12-09T14:52:43+08:00",
-      "latest_date": "20261207",
-      "total_cached_rows": 30904,
+      "started_at": "2026-12-10T09:27:13+08:00",
+      "finished_at": "2026-12-10T09:28:02+08:00",
+      "latest_date": "20261208",
+      "total_cached_rows": 30906,
       "source_details": {
         "DGS2": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261207",
+          "latest_date": "20261208",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -202,7 +202,7 @@
         "DGS10": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261207",
+          "latest_date": "20261208",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -218,7 +218,7 @@
             "WSHOSHO": "20261202",
             "WALCL": "20261202",
             "WDTGAL": "20261202",
-            "RRPONTSYD": "20261208"
+            "RRPONTSYD": "20261209"
           },
           "input_sources": {
             "WSHOSHO": "Federal Reserve H.4.1 fallback",
@@ -269,8 +269,8 @@
         }
       },
       "latest_by_series": {
-        "DGS2": "20261207",
-        "DGS10": "20261207",
+        "DGS2": "20261208",
+        "DGS10": "20261208",
         "NET_USD_LIQUIDITY_SOMA": "20261202",
         "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20261202",
         "PCE_YOY": "20260701",
@@ -279,13 +279,13 @@
         "US_PMI_SERVICES": "20261101"
       },
       "note": "DGS2/DGS10独立抓取；美元净流动性支持官方备用源；PCE同比来自BEA NIPA 2.8.4，联邦基金利率来自美联储H.15；美国PMI为S&P Global制造业与服务业公开样本。",
-      "cached_rows": 30904
+      "cached_rows": 30906
     },
     "valuation": {
       "status": "success",
       "rows": 9793,
-      "started_at": "2026-12-10T06:31:12+08:00",
-      "finished_at": "2026-12-10T06:32:26+08:00",
+      "started_at": "2026-12-10T09:28:02+08:00",
+      "finished_at": "2026-12-10T09:28:42+08:00",
       "latest_date": "20261209",
       "total_cached_rows": 28656,
       "indices": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-10T06:32:26+08:00",
-      "finished_at": "2026-12-10T06:32:26+08:00",
+      "started_at": "2026-12-10T09:28:42+08:00",
+      "finished_at": "2026-12-10T09:28:42+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -438,8 +438,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-10T09:06:44+08:00",
-      "finished_at": "2026-12-10T09:06:47+08:00",
+      "started_at": "2026-12-10T09:28:42+08:00",
+      "finished_at": "2026-12-10T09:28:45+08:00",
       "latest_date": "20261201",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -448,8 +448,8 @@
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-10T06:32:26+08:00",
-      "finished_at": "2026-12-10T06:32:26+08:00",
+      "started_at": "2026-12-10T09:28:42+08:00",
+      "finished_at": "2026-12-10T09:28:42+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 63,
       "skipped": true,
@@ -465,8 +465,8 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261210",
-      "rows": 74023,
-      "cached_rows": 74023,
+      "rows": 74030,
+      "cached_rows": 74030,
       "covered_stocks": 5311,
       "requested_stocks": 5565,
       "failed_stocks": 254,
@@ -494,7 +494,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600804.SH: KeyError('code')；600669.SH: KeyError('code')；600670.SH: KeyError('code')"
+      "error": "600672.SH: KeyError('code')；600705.SH: KeyError('code')；600723.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -505,7 +505,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-10T09:24:25+08:00",
+  "updated_at": "2026-12-10T09:53:19+08:00",
   "overall_status": "partial",
-  "last_update_mode": "evening"
+  "last_update_mode": "all"
 }
