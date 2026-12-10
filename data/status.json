@@ -448,8 +448,8 @@
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-10T09:28:42+08:00",
-      "finished_at": "2026-12-10T09:28:42+08:00",
+      "started_at": "2026-12-11T02:53:16+08:00",
+      "finished_at": "2026-12-11T02:53:16+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 63,
       "skipped": true,
@@ -505,7 +505,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-11T00:48:37+08:00",
+  "updated_at": "2026-12-11T02:53:28+08:00",
   "overall_status": "partial",
-  "last_update_mode": "macro"
+  "last_update_mode": "snapshot"
 }
