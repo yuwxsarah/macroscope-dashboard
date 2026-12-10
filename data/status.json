@@ -79,11 +79,11 @@
     },
     "market": {
       "status": "partial",
-      "rows": 24324,
-      "started_at": "2026-12-10T09:26:51+08:00",
-      "finished_at": "2026-12-10T09:27:13+08:00",
+      "rows": 24333,
+      "started_at": "2026-12-10T18:32:05+08:00",
+      "finished_at": "2026-12-10T18:32:26+08:00",
       "latest_date": "20261210",
-      "total_cached_rows": 34329,
+      "total_cached_rows": 34330,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -126,47 +126,47 @@
         },
         "DX-Y.NYB": {
           "status": "success",
-          "rows": 1746,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         },
         "AAPL": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
@@ -180,13 +180,13 @@
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34329
+      "cached_rows": 34330
     },
     "global_macro": {
       "status": "partial",
       "rows": 401,
-      "started_at": "2026-12-10T09:27:13+08:00",
-      "finished_at": "2026-12-10T09:28:02+08:00",
+      "started_at": "2026-12-10T18:32:26+08:00",
+      "finished_at": "2026-12-10T18:33:15+08:00",
       "latest_date": "20261208",
       "total_cached_rows": 30906,
       "source_details": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-10T09:28:42+08:00",
-      "finished_at": "2026-12-10T09:28:42+08:00",
+      "started_at": "2026-12-10T18:33:15+08:00",
+      "finished_at": "2026-12-10T18:33:15+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -505,7 +505,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-10T09:53:19+08:00",
+  "updated_at": "2026-12-10T18:33:23+08:00",
   "overall_status": "partial",
-  "last_update_mode": "all"
+  "last_update_mode": "global"
 }
