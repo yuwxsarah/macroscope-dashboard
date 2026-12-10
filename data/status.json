@@ -465,8 +465,8 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261210",
-      "rows": 74030,
-      "cached_rows": 74030,
+      "rows": 66066,
+      "cached_rows": 66066,
       "covered_stocks": 5311,
       "requested_stocks": 5565,
       "failed_stocks": 254,
@@ -494,7 +494,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600672.SH: KeyError('code')；600705.SH: KeyError('code')；600723.SH: KeyError('code')"
+      "error": "600670.SH: KeyError('code')；600659.SH: KeyError('code')；600772.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -505,7 +505,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-10T18:33:23+08:00",
+  "updated_at": "2026-12-10T20:52:16+08:00",
   "overall_status": "partial",
   "last_update_mode": "global"
 }
