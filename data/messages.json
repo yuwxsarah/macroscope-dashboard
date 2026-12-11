@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 08:32:07+08:00",
+  "updated_at": "2026-12-11 10:25:49+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -109,9 +109,23 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-8e5cfc8ff31c3620",
+      "category": "重大新闻",
+      "title": "A股四大指数集体低开，旅游及酒店板块表现活跃 盘面上，贵金属、半导体芯片、CPO、PCB板块跌幅居前。 3121 53分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103477790.html",
+      "published_at": "2026-12-11",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-fe3d1d5c91886ee2",
       "category": "重大新闻",
-      "title": "盘前必读丨2027年经济工作要把握好6个重大问题；特锐德再签算力大单 机构认为，外部扰动逐步落地，反弹先看结构性机会。 1354 18分钟前",
+      "title": "盘前必读丨2027年经济工作要把握好6个重大问题；特锐德再签算力大单 机构认为，外部扰动逐步落地，反弹先看结构性机会。 5 24387 2小时前",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103477587.html",
@@ -139,7 +153,7 @@
     {
       "id": "auto-yicai-2b67da63aa0675c3",
       "category": "重大新闻",
-      "title": "年末券商并购陆续落地实施，后续整合成效成为新看点 行业并购的看点正从交易转向整合，整合深度将决定协同能否实现。 10 3989 昨天 20:54",
+      "title": "年末券商并购陆续落地实施，后续整合成效成为新看点 行业并购的看点正从交易转向整合，整合深度将决定协同能否实现。 10 4795 昨天 20:54",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103477016.html",
@@ -157,6 +171,34 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103477010.html",
+      "published_at": "2026-12-11",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-fe3d1d5c91886ee2",
+      "category": "重大新闻",
+      "title": "盘前必读丨2027年经济工作要把握好6个重大问题；特锐德再签算力大单 机构认为，外部扰动逐步落地，反弹先看结构性机会。 1354 18分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103477587.html",
+      "published_at": "2026-12-11",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-2b67da63aa0675c3",
+      "category": "重大新闻",
+      "title": "年末券商并购陆续落地实施，后续整合成效成为新看点 行业并购的看点正从交易转向整合，整合深度将决定协同能否实现。 10 3989 昨天 20:54",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103477016.html",
       "published_at": "2026-12-11",
       "symbols": [
         "A股"
@@ -1745,48 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-264a5e5f4824ffc4",
-      "category": "重大新闻",
-      "title": "收盘｜沪指跌0.1% 化工股爆发 沪深两市成交额1.63万亿，较上一个交易日缩量1900亿。 6 5446 3小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103466365.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-6afc2c9ef6bde135",
-      "category": "重大新闻",
-      "title": "加仓 455 20分钟前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103466637.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-17392eb7f725ffd2",
-      "category": "重大新闻",
-      "title": "连板股追踪丨A股今日共92只个股涨停 常山北明6连板 网络安全板块格尔软件、山石网科2连板。一图速览今日连板股>> 3090 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103466401.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-11 08:32:07+08:00",
+  "last_checked_at": "2026-12-11 10:25:49+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 74286,
+    "rows": 74367,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
-    "news_symbols_with_items": 5492,
-    "notice_rows": 37992,
-    "stock_news_rows": 36294,
+    "news_symbols_with_items": 5493,
+    "notice_rows": 37995,
+    "stock_news_rows": 36372,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
