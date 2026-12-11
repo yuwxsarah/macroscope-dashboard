@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 175,
-      "started_at": "2026-12-11T12:19:42+08:00",
-      "finished_at": "2026-12-11T12:20:03+08:00",
+      "started_at": "2026-12-12T02:04:44+08:00",
+      "finished_at": "2026-12-12T02:05:07+08:00",
       "latest_date": "202610",
       "total_cached_rows": 175,
       "source_details": {
@@ -47,10 +47,10 @@
     "liquidity": {
       "status": "partial",
       "rows": 62,
-      "started_at": "2026-12-11T12:20:03+08:00",
-      "finished_at": "2026-12-11T12:20:04+08:00",
-      "latest_date": "20261210",
-      "total_cached_rows": 5075,
+      "started_at": "2026-12-12T02:05:07+08:00",
+      "finished_at": "2026-12-12T02:05:08+08:00",
+      "latest_date": "20261211",
+      "total_cached_rows": 5076,
       "source_details": {
         "shibor_on": {
           "status": "failed",
@@ -59,9 +59,9 @@
         "dr": {
           "status": "success",
           "rows": 62,
-          "latest_date": "20261210",
-          "dr001_pct": 1.2472,
-          "dr007_pct": 1.2788,
+          "latest_date": "20261211",
+          "dr001_pct": 1.2483,
+          "dr007_pct": 1.2731,
           "urls_used": [
             "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/currency/prr-chrt.csv"
           ],
@@ -70,12 +70,12 @@
         }
       },
       "latest_by_series": {
-        "dr001_pct": "20261210",
-        "dr007_pct": "20261210",
+        "dr001_pct": "20261211",
+        "dr007_pct": "20261211",
         "shibor_on_pct": "20261113"
       },
       "note": "DR来自中国货币网，严格不以FDR替代。",
-      "cached_rows": 5075
+      "cached_rows": 5076
     },
     "market": {
       "status": "partial",
@@ -502,7 +502,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-11T21:39:06+08:00",
+  "updated_at": "2026-12-12T02:05:18+08:00",
   "overall_status": "partial",
-  "last_update_mode": "global"
+  "last_update_mode": "macro"
 }

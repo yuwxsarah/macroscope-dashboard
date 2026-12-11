@@ -30,7 +30,7 @@
       "status": "ok"
     },
     "liquidity.csv": {
-      "rows": 5075,
+      "rows": 5076,
       "columns": [
         "trade_date",
         "dr001_pct",
