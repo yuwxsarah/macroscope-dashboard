@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 20:52:08+08:00",
+  "updated_at": "2026-12-11 08:32:07+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -109,13 +109,69 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-fe3d1d5c91886ee2",
+      "category": "重大新闻",
+      "title": "盘前必读丨2027年经济工作要把握好6个重大问题；特锐德再签算力大单 机构认为，外部扰动逐步落地，反弹先看结构性机会。 1354 18分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103477587.html",
+      "published_at": "2026-12-11",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-83352c89eef99aea",
+      "category": "重大新闻",
+      "title": "美联储明年或再加息两次，A股趋势性修复待验证 “当前A股定价主线已经更多转向内部政策与产业逻辑，外部冲击从决定性变量降为扰动变量，但这不代表后续完全不受海外利率",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103477221.html",
+      "published_at": "2026-12-11",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-2b67da63aa0675c3",
+      "category": "重大新闻",
+      "title": "年末券商并购陆续落地实施，后续整合成效成为新看点 行业并购的看点正从交易转向整合，整合深度将决定协同能否实现。 10 3989 昨天 20:54",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103477016.html",
+      "published_at": "2026-12-11",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-a97c2d1edae51c9d",
       "category": "重大新闻",
       "title": "美联储年内二次加息落定，金价“V型”震荡后怎么走？ 美联储年内第二次加息落地后，伦敦现货黄金先跌后涨，市场普遍认为这轮“V型”反转源于预期差交易而非加息本身，后",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103477010.html",
-      "published_at": "2026-12-10",
+      "published_at": "2026-12-11",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-eafe7115822280f0",
+      "category": "重大新闻",
+      "title": "晚间公告丨12月10日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 9 41034 昨天 18:30",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103476964.html",
+      "published_at": "2026-12-11",
       "symbols": [
         "A股"
       ],
@@ -1731,62 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-264a5e5f4824ffc4",
-      "category": "重大新闻",
-      "title": "收盘｜沪指跌0.1% 化工股爆发 沪深两市成交额1.63万亿，较上一个交易日缩量1900亿。 3927 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103466365.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-87d1cd7a0974d5ae",
-      "category": "重大新闻",
-      "title": "A股四大指数集体低开，教育、化工等板块涨幅居前 盘面上，元件、稀土永磁、CPO板块走低。 6 6748 7小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103465562.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-04acaa28cebb8d1e",
-      "category": "重大新闻",
-      "title": "盘前必读丨新央企中国特种化工集团组建；富时罗素中国指数系列调整 机构认为，稳市信号提振信心，震荡修复值得期待。 7 33966 9小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103465356.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-2f9cd3f3116eca5e",
-      "category": "重大新闻",
-      "title": "A股多路资金悄然进场，机构跨年布局策略分化 告别开门红执念，公募回归中长期产品规划。 8422 昨天 21:13",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103465053.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-10 20:52:08+08:00",
+  "last_checked_at": "2026-12-11 08:32:07+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 66066,
+    "rows": 74286,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
-    "news_symbols_with_items": 5455,
-    "notice_rows": 29191,
-    "stock_news_rows": 36875,
+    "news_symbols_with_items": 5492,
+    "notice_rows": 37992,
+    "stock_news_rows": 36294,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
