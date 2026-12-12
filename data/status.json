@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 175,
-      "started_at": "2026-12-12T02:04:44+08:00",
-      "finished_at": "2026-12-12T02:05:07+08:00",
+      "started_at": "2026-12-12T11:43:00+08:00",
+      "finished_at": "2026-12-12T11:43:21+08:00",
       "latest_date": "202610",
       "total_cached_rows": 175,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 62,
-      "started_at": "2026-12-12T02:05:07+08:00",
-      "finished_at": "2026-12-12T02:05:08+08:00",
+      "started_at": "2026-12-12T11:43:21+08:00",
+      "finished_at": "2026-12-12T11:43:22+08:00",
       "latest_date": "20261211",
       "total_cached_rows": 5076,
       "source_details": {
@@ -438,9 +438,9 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-11T12:22:57+08:00",
-      "finished_at": "2026-12-11T12:23:00+08:00",
-      "latest_date": "20261204",
+      "started_at": "2026-12-12T11:43:22+08:00",
+      "finished_at": "2026-12-12T11:43:25+08:00",
+      "latest_date": "20261208",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
       "cached_rows": 300
@@ -494,7 +494,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600672.SH: KeyError('code')；600670.SH: KeyError('code')；600656.SH: KeyError('code')"
+      "error": "600700.SH: KeyError('code')；600701.SH: KeyError('code')；600647.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -505,7 +505,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-12T10:39:16+08:00",
+  "updated_at": "2026-12-12T12:00:31+08:00",
   "overall_status": "partial",
-  "last_update_mode": "close"
+  "last_update_mode": "evening"
 }
