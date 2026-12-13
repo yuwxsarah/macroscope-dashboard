@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 10:35:40+08:00",
+  "updated_at": "2026-12-13 19:31:17+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -109,6 +109,34 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-c81f3870e97fe54b",
+      "category": "重大新闻",
+      "title": "机构论后市丨年底阶段建议等待海外压力测试落地；重点关注三方面配置机会 A股后市怎么走？看看机构怎么说。 2315 1小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480079.html",
+      "published_at": "2026-12-13",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-13ccfee2e939da7a",
+      "category": "重大新闻",
+      "title": "国泰君安国际前高层涉洗黑钱2100万港元被起诉 经深入调查，廉署已于12月10日落案起诉一名证券行高层人员、其妻子及另外两名同党，控告他们涉嫌清洗犯罪得益共逾2",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480061.html",
+      "published_at": "2026-12-13",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-048acf5a60aad533",
       "category": "重大新闻",
       "title": "A股重要调整，明起实施 根据指数编制规则，深圳证券交易所、深圳证券信息有限公司（下称“深证信息”）决定于2026年12月14日对深证成指、创业板指、深证100、",
@@ -125,7 +153,7 @@
     {
       "id": "auto-yicai-05c7cd301609443a",
       "category": "重大新闻",
-      "title": "下周关注丨11月份国民经济运行情况将公布，这些投资机会最靠谱 11月份国民经济运行情况将公布；多条指数编制方案将修订实施；多个产业大会将陆续召开...... 3",
+      "title": "下周关注丨11月份国民经济运行情况将公布，这些投资机会最靠谱 11月份国民经济运行情况将公布；多条指数编制方案将修订实施；多个产业大会将陆续召开...... 9",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103479921.html",
@@ -143,6 +171,20 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103479846.html",
+      "published_at": "2026-12-13",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-05c7cd301609443a",
+      "category": "重大新闻",
+      "title": "下周关注丨11月份国民经济运行情况将公布，这些投资机会最靠谱 11月份国民经济运行情况将公布；多条指数编制方案将修订实施；多个产业大会将陆续召开...... 3",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103479921.html",
       "published_at": "2026-12-13",
       "symbols": [
         "A股"
@@ -1745,48 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-3d1e977c9848a70f",
-      "category": "重大新闻",
-      "title": "摩尔线程解禁日天量换手，资金博弈国产算力兑现节奏 上市一年解禁首日，摩尔线程盘中创249.23元新低后收红 7647 昨天 20:45",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103471620.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-b298d390ca8b02da",
-      "category": "重大新闻",
-      "title": "主动权益基金不到两成赚钱，年末冲刺谁能笑到最后？ 翻倍基清零背后：基金经理的年终考如何交卷？ 4237 昨天 20:33",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103471589.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-25d4f8ff9b856fba",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月7日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 34834 昨天 19:00",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103471407.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-13 10:35:40+08:00",
+  "last_checked_at": "2026-12-13 19:31:17+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 73938,
+    "rows": 70504,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
-    "news_symbols_with_items": 5495,
-    "notice_rows": 38033,
-    "stock_news_rows": 35905,
+    "news_symbols_with_items": 5483,
+    "notice_rows": 34584,
+    "stock_news_rows": 35920,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
