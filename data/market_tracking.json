@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 20:15:56+08:00",
+  "updated_at": "2026-12-15 01:19:12+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "每日随公开数据刷新",
@@ -355,8 +355,8 @@
   "tracking": {
     "trade_date": "20261127",
     "summary": {
-      "market_score": 49.8,
-      "market_score_before_gate": 49.8,
+      "market_score": 49.2,
+      "market_score_before_gate": 49.2,
       "risk_score": 45.7,
       "risk_level": "橙色",
       "market_phase": "防御期 / 橙色降风险",
@@ -380,14 +380,14 @@
       {
         "name": "宏观周期",
         "weight": 15,
-        "score": 34.7,
+        "score": 33.3,
         "raw_score": 1.7,
         "weighted_score": 5.1,
         "status": "偏弱",
         "basis": [
           "制造业PMI 暂无",
           "M1-M2剪刀差 暂无个百分点",
-          "社融存量同比 7.20%"
+          "社融存量同比 7.00%"
         ],
         "blueprint": [
           "经济动能 25%：PMI、工业增加值、社零、投资",
@@ -419,13 +419,13 @@
       {
         "name": "政策环境",
         "weight": 15,
-        "score": 34.0,
-        "raw_score": 1.7,
-        "weighted_score": 5.1,
+        "score": 32.7,
+        "raw_score": 1.6,
+        "weighted_score": 4.8,
         "status": "偏弱",
         "basis": [
           "公开高频政策指标暂未接入，当前用流动性、信用扩张和经济动能做代理",
-          "社融存量同比 7.20%",
+          "社融存量同比 7.00%",
           "DR007近5期变化 0.02个百分点"
         ],
         "blueprint": [
@@ -439,13 +439,13 @@
       {
         "name": "盈利周期",
         "weight": 15,
-        "score": 22.1,
-        "raw_score": 1.1,
-        "weighted_score": 3.3,
+        "score": 20.7,
+        "raw_score": 1.0,
+        "weighted_score": 3.0,
         "status": "偏弱",
         "basis": [
           "制造业PMI 暂无",
-          "社融存量同比 7.20%",
+          "社融存量同比 7.00%",
           "主要A股指数20日动量均值 -6.05%"
         ],
         "blueprint": [
@@ -583,7 +583,7 @@
         "level": "中",
         "basis": [
           "指数PE历史分位均值 54%",
-          "盈利周期原始分 1.1/5"
+          "盈利周期原始分 1.0/5"
         ]
       },
       {
@@ -594,7 +594,7 @@
         "level": "中",
         "basis": [
           "当前尚未接入政策文本事件库，先用政策代理指标与市场反应判断",
-          "政策环境原始分 1.7/5"
+          "政策环境原始分 1.6/5"
         ]
       }
     ],

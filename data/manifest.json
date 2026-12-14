@@ -5,7 +5,7 @@
   "warnings": [],
   "data": {
     "macro.csv": {
-      "rows": 175,
+      "rows": 176,
       "columns": [
         "month",
         "cpi_mom_pct",
@@ -30,7 +30,7 @@
       "status": "ok"
     },
     "liquidity.csv": {
-      "rows": 5076,
+      "rows": 5077,
       "columns": [
         "trade_date",
         "dr001_pct",

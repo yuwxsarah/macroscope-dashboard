@@ -3,11 +3,11 @@
   "datasets": {
     "macro": {
       "status": "partial",
-      "rows": 175,
-      "started_at": "2026-12-14T10:11:18+08:00",
-      "finished_at": "2026-12-14T10:11:43+08:00",
-      "latest_date": "202610",
-      "total_cached_rows": 175,
+      "rows": 176,
+      "started_at": "2026-12-15T01:18:36+08:00",
+      "finished_at": "2026-12-15T01:19:04+08:00",
+      "latest_date": "202611",
+      "total_cached_rows": 176,
       "source_details": {
         "components": {
           "money_supply": {
@@ -16,13 +16,13 @@
           },
           "social_financing": {
             "status": "success",
-            "rows": 14,
+            "rows": 15,
             "source": "中国人民银行金融统计数据报告",
             "note": "月度增量由年内累计值按月差分得到"
           },
           "social_financing_stock": {
             "status": "success",
-            "rows": 14,
+            "rows": 15,
             "source": "中国人民银行金融统计数据报告"
           },
           "pmi": {
@@ -42,15 +42,15 @@
           "社会融资规模: AttributeError('macro_china_shrzgm 已在 1.20.42 更名为 macro_china_social_financing，请改用 ak.macro_china_social_financing；参数与返回的列也可能有调整，用 ak.interface_info(\"macro_china_social_financing\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename')"
         ]
       },
-      "cached_rows": 175
+      "cached_rows": 176
     },
     "liquidity": {
       "status": "partial",
       "rows": 62,
-      "started_at": "2026-12-14T10:11:43+08:00",
-      "finished_at": "2026-12-14T10:11:43+08:00",
-      "latest_date": "20261211",
-      "total_cached_rows": 5076,
+      "started_at": "2026-12-15T01:19:04+08:00",
+      "finished_at": "2026-12-15T01:19:06+08:00",
+      "latest_date": "20261214",
+      "total_cached_rows": 5077,
       "source_details": {
         "shibor_on": {
           "status": "failed",
@@ -59,9 +59,9 @@
         "dr": {
           "status": "success",
           "rows": 62,
-          "latest_date": "20261211",
-          "dr001_pct": 1.2483,
-          "dr007_pct": 1.2731,
+          "latest_date": "20261214",
+          "dr001_pct": 1.2464,
+          "dr007_pct": 1.287,
           "urls_used": [
             "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/currency/prr-chrt.csv"
           ],
@@ -70,12 +70,12 @@
         }
       },
       "latest_by_series": {
-        "dr001_pct": "20261211",
-        "dr007_pct": "20261211",
+        "dr001_pct": "20261214",
+        "dr007_pct": "20261214",
         "shibor_on_pct": "20261113"
       },
       "note": "DR来自中国货币网，严格不以FDR替代。",
-      "cached_rows": 5076
+      "cached_rows": 5077
     },
     "market": {
       "status": "partial",
@@ -505,7 +505,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-14T20:15:56+08:00",
+  "updated_at": "2026-12-15T01:19:12+08:00",
   "overall_status": "partial",
-  "last_update_mode": "global"
+  "last_update_mode": "macro"
 }
