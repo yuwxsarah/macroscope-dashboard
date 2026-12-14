@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 19:31:17+08:00",
+  "updated_at": "2026-12-14 10:28:23+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -108,6 +108,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-f95efe0c6f24568e",
+      "category": "重大新闻",
+      "title": "A股四大股指集体高开，游戏板块走强 盘面上，游戏、华为昇腾、ChatGPT板块走强。 2656 43分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480522.html",
+      "published_at": "2026-12-14",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-06cc58bb7eb6e800",
+      "category": "重大新闻",
+      "title": "盘前必读丨A股多只重要指数样本调整；证监会严查晶华微财务造假 机构认为，提高配置积极性，重视成长资产弹性与消费相对优势。 27518 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480261.html",
+      "published_at": "2026-12-14",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-b1944a6880917938",
+      "category": "重大新闻",
+      "title": "多方呵护资本市场，稳市部署转向制度化 A股内在稳定性有望持续增强。 33873 昨天 21:35",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480155.html",
+      "published_at": "2026-12-14",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-c3322f9587fa6e95",
+      "category": "重大新闻",
+      "title": "一周IPO“三进三出”：力玄运动转战深主板，威邦运动“二进宫”告败 年末，A股市场新增受理IPO申请的数量有所增加。12月7日～12月13日当周，沪深北交易所便",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480121.html",
+      "published_at": "2026-12-14",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-b5a71a62bc31220e",
+      "category": "重大新闻",
+      "title": "目标估值约1.67万亿，DeepSeek上市传闻引发概念股躁动 万亿市值的大模型“巨无霸”要来了吗？ 22496 昨天 20:22",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480120.html",
+      "published_at": "2026-12-14",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-c81f3870e97fe54b",
       "category": "重大新闻",
@@ -1717,76 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-25d4f8ff9b856fba",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月7日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 40073 昨天 19:00",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103471407.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-3d1e977c9848a70f",
-      "category": "重大新闻",
-      "title": "摩尔线程解禁日天量换手，资金博弈国产算力兑现节奏 上市一年解禁首日，摩尔线程盘中创249.23元新低后收红 9073 昨天 20:45",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103471620.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-b298d390ca8b02da",
-      "category": "重大新闻",
-      "title": "主动权益基金不到两成赚钱，年末冲刺谁能笑到最后？ 翻倍基清零背后：基金经理的年终考如何交卷？ 5291 昨天 20:33",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103471589.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-25d4f8ff9b856fba",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月7日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 37066 昨天 19:00",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103471407.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-8fbd22fb8e339441",
-      "category": "重大新闻",
-      "title": "龙虎榜丨机构今日买入这17股，卖出茂莱光学2.66亿元 共44只个股出现了机构的身影。 10468 昨天 18:13",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103471304.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-13 19:31:17+08:00",
+  "last_checked_at": "2026-12-14 10:28:23+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 70504,
+    "rows": 72027,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
-    "news_symbols_with_items": 5483,
-    "notice_rows": 34584,
-    "stock_news_rows": 35920,
+    "news_symbols_with_items": 5478,
+    "notice_rows": 36611,
+    "stock_news_rows": 35416,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
