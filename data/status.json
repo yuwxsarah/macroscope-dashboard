@@ -461,19 +461,18 @@
     },
     "messages": {
       "status": "partial",
-      "latest_date": "20261215",
-      "rows": 74684,
-      "cached_rows": 74684,
-      "covered_stocks": 5311,
+      "latest_date": "20261216",
+      "rows": 77210,
+      "cached_rows": 77210,
+      "covered_stocks": 5312,
       "requested_stocks": 5565,
-      "failed_stocks": 254,
-      "coverage_rate": 0.9544,
+      "failed_stocks": 253,
+      "coverage_rate": 0.9545,
       "failed_symbols_sample": [
         "000003.SZ",
         "000005.SZ",
         "000013.SZ",
         "000018.SZ",
-        "000023.SZ",
         "000024.SZ",
         "000033.SZ",
         "000046.SZ",
@@ -488,10 +487,11 @@
         "000515.SZ",
         "000540.SZ",
         "000542.SZ",
-        "000562.SZ"
+        "000562.SZ",
+        "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600680.SH: KeyError('code')；600669.SH: KeyError('code')；600652.SH: KeyError('code')"
+      "error": "600695.SH: KeyError('code')；600677.SH: KeyError('code')；600680.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -502,7 +502,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-16T00:06:48+08:00",
+  "updated_at": "2026-12-16T02:13:52+08:00",
   "overall_status": "partial",
   "last_update_mode": "global"
 }
