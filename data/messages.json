@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 14:44:13+08:00",
+  "updated_at": "2026-12-15 16:16:44+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -108,6 +108,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-0e23eaa5dcc07658",
+      "category": "重大新闻",
+      "title": "连板股追踪丨A股今日共42只个股涨停 这只电力股3连板 其中电力板块大连热电3连板。一图速览今日连板股>> 672 19分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103483232.html",
+      "published_at": "2026-12-15",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-78a25867605e01ee",
+      "category": "重大新闻",
+      "title": "收盘｜沪指跌0.14% 半导体板块活跃 沪深两市成交额1.35万亿，较上一个交易日缩量1380亿。 3059 45分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103483133.html",
+      "published_at": "2026-12-15",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-dd881dc4cf44c323",
+      "category": "重大新闻",
+      "title": "A股四大指数集体低开，电力、零售板块逆势活跃 半导体、通信设备、能源金属板块下挫。 6 4237 6小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103482487.html",
+      "published_at": "2026-12-15",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d148eb09b3c90275",
+      "category": "重大新闻",
+      "title": "盘前必读丨事关股市，中央财办、证监会重磅发声；璞泰来拟投资超百亿元建设四大项目 机构认为，估值、政策、机构低配是目前股价重要支撑因素。 36353 8小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103482253.html",
+      "published_at": "2026-12-15",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-e96bfa26f617d7e6",
+      "category": "重大新闻",
+      "title": "发得多、退得快，公募基金“洗牌”提速 基金“上新”热闹，“续航”才是通关密码。 16854 昨天 21:11",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103481953.html",
+      "published_at": "2026-12-15",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-dd881dc4cf44c323",
       "category": "重大新闻",
@@ -1717,76 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-4e5c6390e98b34ce",
-      "category": "重大新闻",
-      "title": "资本市场稳市重点明晰，增量政策值得期待 常态化资金保障、投融资改革配套细则等具体举措，有望进一步明确。 5849 昨天 22:32",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103473768.html",
-      "published_at": "2026-12-09",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-468a6e12e80ec165",
-      "category": "重大新闻",
-      "title": "国资委定调 \"坚决合并精简\" ，光伏底部并购整合有望提速 本轮央企整合有望为光伏产能出清和供需再平衡打开新的路径。 6314 昨天 22:24",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103473750.html",
-      "published_at": "2026-12-09",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-4d540f0d5c25299e",
-      "category": "重大新闻",
-      "title": "科技投资的中场思考：穿越估值波动，锚定长期确定性 探寻科技投资下半场的确定性与价值锚点。 4020 昨天 21:04",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103473615.html",
-      "published_at": "2026-12-09",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-b1a6d05fb4944f5e",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月8日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 24232 昨天 18:51",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103473383.html",
-      "published_at": "2026-12-09",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-4e5c6390e98b34ce",
-      "category": "重大新闻",
-      "title": "资本市场稳市重点明晰，增量政策值得期待 常态化资金保障、投融资改革配套细则等具体举措，有望进一步明确。 5632 昨天 22:32",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103473768.html",
-      "published_at": "2026-12-09",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-15 14:44:13+08:00",
+  "last_checked_at": "2026-12-15 16:16:44+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 74525,
+    "rows": 72820,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
-    "news_symbols_with_items": 5498,
-    "notice_rows": 38195,
-    "stock_news_rows": 36330,
+    "news_symbols_with_items": 5494,
+    "notice_rows": 36448,
+    "stock_news_rows": 36372,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
