@@ -80,8 +80,8 @@
     "market": {
       "status": "partial",
       "rows": 24380,
-      "started_at": "2026-12-16T10:59:06+08:00",
-      "finished_at": "2026-12-16T10:59:28+08:00",
+      "started_at": "2026-12-16T11:57:11+08:00",
+      "finished_at": "2026-12-16T11:57:33+08:00",
       "latest_date": "20261216",
       "total_cached_rows": 34385,
       "symbols": {
@@ -284,8 +284,8 @@
     "valuation": {
       "status": "success",
       "rows": 9809,
-      "started_at": "2026-12-16T10:59:28+08:00",
-      "finished_at": "2026-12-16T11:00:10+08:00",
+      "started_at": "2026-12-16T11:57:33+08:00",
+      "finished_at": "2026-12-16T11:58:18+08:00",
       "latest_date": "20261215",
       "total_cached_rows": 28684,
       "indices": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-16T11:01:37+08:00",
-      "finished_at": "2026-12-16T11:01:37+08:00",
+      "started_at": "2026-12-16T11:59:05+08:00",
+      "finished_at": "2026-12-16T11:59:05+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -448,8 +448,8 @@
     "sentiment": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-16T11:00:10+08:00",
-      "finished_at": "2026-12-16T11:01:37+08:00",
+      "started_at": "2026-12-16T11:58:18+08:00",
+      "finished_at": "2026-12-16T11:59:05+08:00",
       "error": "DataFetchError(\"A股实时行情失败: 东方财富沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 新浪沪深京A股实时行情: 当前AKShare版本无此接口 | 东方财富沪深A股分市场行情: DataFetchError('数据源返回空表')\")"
     },
     "a_share_universe": {
@@ -462,8 +462,8 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261216",
-      "rows": 77348,
-      "cached_rows": 77348,
+      "rows": 77361,
+      "cached_rows": 77361,
       "covered_stocks": 5312,
       "requested_stocks": 5565,
       "failed_stocks": 253,
@@ -491,7 +491,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600723.SH: KeyError('code')；600656.SH: KeyError('code')；600652.SH: KeyError('code')"
+      "error": "600670.SH: KeyError('code')；600656.SH: KeyError('code')；600646.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -502,7 +502,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-16T11:21:12+08:00",
+  "updated_at": "2026-12-16T12:31:13+08:00",
   "overall_status": "partial",
   "last_update_mode": "close"
 }
