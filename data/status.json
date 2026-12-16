@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 176,
-      "started_at": "2026-12-17T04:02:10+08:00",
-      "finished_at": "2026-12-17T04:02:28+08:00",
+      "started_at": "2026-12-17T04:18:13+08:00",
+      "finished_at": "2026-12-17T04:18:34+08:00",
       "latest_date": "202611",
       "total_cached_rows": 176,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 62,
-      "started_at": "2026-12-17T04:02:28+08:00",
-      "finished_at": "2026-12-17T04:02:29+08:00",
+      "started_at": "2026-12-17T04:18:34+08:00",
+      "finished_at": "2026-12-17T04:18:35+08:00",
       "latest_date": "20261216",
       "total_cached_rows": 5079,
       "source_details": {
@@ -80,8 +80,8 @@
     "market": {
       "status": "partial",
       "rows": 24398,
-      "started_at": "2026-12-17T02:00:28+08:00",
-      "finished_at": "2026-12-17T02:00:51+08:00",
+      "started_at": "2026-12-17T04:18:35+08:00",
+      "finished_at": "2026-12-17T04:18:57+08:00",
       "latest_date": "20261216",
       "total_cached_rows": 34397,
       "symbols": {
@@ -185,10 +185,10 @@
     "global_macro": {
       "status": "partial",
       "rows": 401,
-      "started_at": "2026-12-16T17:55:01+08:00",
-      "finished_at": "2026-12-16T17:55:50+08:00",
+      "started_at": "2026-12-17T04:18:57+08:00",
+      "finished_at": "2026-12-17T04:19:44+08:00",
       "latest_date": "20261214",
-      "total_cached_rows": 30916,
+      "total_cached_rows": 30918,
       "source_details": {
         "DGS2": {
           "status": "success",
@@ -218,7 +218,7 @@
             "WSHOSHO": "20261209",
             "WALCL": "20261209",
             "WDTGAL": "20261209",
-            "RRPONTSYD": "20261215"
+            "RRPONTSYD": "20261216"
           },
           "input_sources": {
             "WSHOSHO": "Federal Reserve H.4.1 fallback",
@@ -256,14 +256,14 @@
         "US_PMI_MANUFACTURING": {
           "status": "success",
           "rows": 37,
-          "latest_date": "20261101",
+          "latest_date": "20261201",
           "source": "S&P Global / Trading Economics公开图表（公开样本）",
           "coverage_note": "公开图表仅提供有限历史样本，刷新时与本地历史合并保存。"
         },
         "US_PMI_SERVICES": {
           "status": "success",
           "rows": 37,
-          "latest_date": "20261101",
+          "latest_date": "20261201",
           "source": "S&P Global / Trading Economics公开图表（公开样本）",
           "coverage_note": "公开图表仅提供有限历史样本，刷新时与本地历史合并保存。"
         }
@@ -275,17 +275,17 @@
         "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20261209",
         "PCE_YOY": "20260701",
         "FEDFUNDS": "20261101",
-        "US_PMI_MANUFACTURING": "20261101",
-        "US_PMI_SERVICES": "20261101"
+        "US_PMI_MANUFACTURING": "20261201",
+        "US_PMI_SERVICES": "20261201"
       },
       "note": "DGS2/DGS10独立抓取；美元净流动性支持官方备用源；PCE同比来自BEA NIPA 2.8.4，联邦基金利率来自美联储H.15；美国PMI为S&P Global制造业与服务业公开样本。",
-      "cached_rows": 30916
+      "cached_rows": 30918
     },
     "valuation": {
       "status": "success",
       "rows": 9813,
-      "started_at": "2026-12-17T02:00:51+08:00",
-      "finished_at": "2026-12-17T02:01:30+08:00",
+      "started_at": "2026-12-17T04:19:44+08:00",
+      "finished_at": "2026-12-17T04:20:30+08:00",
       "latest_date": "20261216",
       "total_cached_rows": 28691,
       "indices": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-17T02:01:30+08:00",
-      "finished_at": "2026-12-17T02:01:30+08:00",
+      "started_at": "2026-12-17T04:20:30+08:00",
+      "finished_at": "2026-12-17T04:20:30+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -438,8 +438,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-17T04:02:29+08:00",
-      "finished_at": "2026-12-17T04:02:31+08:00",
+      "started_at": "2026-12-17T04:20:30+08:00",
+      "finished_at": "2026-12-17T04:20:33+08:00",
       "latest_date": "20261209",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -448,8 +448,8 @@
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-17T02:01:30+08:00",
-      "finished_at": "2026-12-17T02:01:30+08:00",
+      "started_at": "2026-12-17T04:20:30+08:00",
+      "finished_at": "2026-12-17T04:20:30+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 63,
       "skipped": true,
@@ -465,8 +465,8 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261217",
-      "rows": 77982,
-      "cached_rows": 77982,
+      "rows": 77979,
+      "cached_rows": 77979,
       "covered_stocks": 5313,
       "requested_stocks": 5565,
       "failed_stocks": 252,
@@ -494,7 +494,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600695.SH: KeyError('code')；600677.SH: KeyError('code')；600680.SH: KeyError('code')"
+      "error": "600695.SH: KeyError('code')；600680.SH: KeyError('code')；600669.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -505,7 +505,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-17T04:16:23+08:00",
+  "updated_at": "2026-12-17T04:35:25+08:00",
   "overall_status": "partial",
-  "last_update_mode": "evening"
+  "last_update_mode": "all"
 }

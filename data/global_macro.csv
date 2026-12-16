@@ -30893,6 +30893,8 @@
 20261130,DGS2,美国2年期国债收益率,4.74,%,美联储H.15当前发布页
 20261201,DGS10,美国10年期国债收益率,5.06,%,美联储H.15当前发布页
 20261201,DGS2,美国2年期国债收益率,4.84,%,美联储H.15当前发布页
+20261201,US_PMI_MANUFACTURING,美国S&P Global制造业PMI,52.2,点,S&P Global / Trading Economics公开图表（公开样本）
+20261201,US_PMI_SERVICES,美国S&P Global服务业PMI,51.7,点,S&P Global / Trading Economics公开图表（公开样本）
 20261202,DGS10,美国10年期国债收益率,5.07,%,美联储H.15当前发布页
 20261202,DGS2,美国2年期国债收益率,4.86,%,美联储H.15当前发布页
 20261202,NET_USD_LIQUIDITY_SOMA,美元净流动性（SOMA-TGA-RRP）,5.5233,万亿美元,美联储H.4.1 / 纽约联储逆回购API（FRED备用）
