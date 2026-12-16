@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 176,
-      "started_at": "2026-12-16T12:56:16+08:00",
-      "finished_at": "2026-12-16T12:56:47+08:00",
+      "started_at": "2026-12-16T13:19:45+08:00",
+      "finished_at": "2026-12-16T13:20:09+08:00",
       "latest_date": "202611",
       "total_cached_rows": 176,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 62,
-      "started_at": "2026-12-16T12:56:47+08:00",
-      "finished_at": "2026-12-16T12:56:48+08:00",
+      "started_at": "2026-12-16T13:20:09+08:00",
+      "finished_at": "2026-12-16T13:20:10+08:00",
       "latest_date": "20261215",
       "total_cached_rows": 5078,
       "source_details": {
@@ -79,11 +79,11 @@
     },
     "market": {
       "status": "partial",
-      "rows": 24380,
-      "started_at": "2026-12-16T11:57:11+08:00",
-      "finished_at": "2026-12-16T11:57:33+08:00",
+      "rows": 24377,
+      "started_at": "2026-12-16T13:20:10+08:00",
+      "finished_at": "2026-12-16T13:20:32+08:00",
       "latest_date": "20261216",
-      "total_cached_rows": 34385,
+      "total_cached_rows": 34386,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -111,17 +111,17 @@
         },
         "^IXIC": {
           "status": "success",
-          "rows": 1748,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         },
         "^GSPC": {
           "status": "success",
-          "rows": 1748,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         },
         "^DJI": {
           "status": "success",
-          "rows": 1748,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         },
         "DX-Y.NYB": {
@@ -180,20 +180,20 @@
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34385
+      "cached_rows": 34386
     },
     "global_macro": {
       "status": "partial",
       "rows": 401,
-      "started_at": "2026-12-16T00:05:50+08:00",
-      "finished_at": "2026-12-16T00:06:39+08:00",
-      "latest_date": "20261211",
-      "total_cached_rows": 30914,
+      "started_at": "2026-12-16T13:20:32+08:00",
+      "finished_at": "2026-12-16T13:21:19+08:00",
+      "latest_date": "20261214",
+      "total_cached_rows": 30916,
       "source_details": {
         "DGS2": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261211",
+          "latest_date": "20261214",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -202,7 +202,7 @@
         "DGS10": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261211",
+          "latest_date": "20261214",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -218,7 +218,7 @@
             "WSHOSHO": "20261209",
             "WALCL": "20261209",
             "WDTGAL": "20261209",
-            "RRPONTSYD": "20261214"
+            "RRPONTSYD": "20261215"
           },
           "input_sources": {
             "WSHOSHO": "Federal Reserve H.4.1 fallback",
@@ -269,8 +269,8 @@
         }
       },
       "latest_by_series": {
-        "DGS2": "20261211",
-        "DGS10": "20261211",
+        "DGS2": "20261214",
+        "DGS10": "20261214",
         "NET_USD_LIQUIDITY_SOMA": "20261209",
         "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20261209",
         "PCE_YOY": "20260701",
@@ -279,13 +279,13 @@
         "US_PMI_SERVICES": "20261101"
       },
       "note": "DGS2/DGS10独立抓取；美元净流动性支持官方备用源；PCE同比来自BEA NIPA 2.8.4，联邦基金利率来自美联储H.15；美国PMI为S&P Global制造业与服务业公开样本。",
-      "cached_rows": 30914
+      "cached_rows": 30916
     },
     "valuation": {
       "status": "success",
       "rows": 9809,
-      "started_at": "2026-12-16T11:57:33+08:00",
-      "finished_at": "2026-12-16T11:58:18+08:00",
+      "started_at": "2026-12-16T13:21:19+08:00",
+      "finished_at": "2026-12-16T13:21:58+08:00",
       "latest_date": "20261215",
       "total_cached_rows": 28684,
       "indices": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-16T11:59:05+08:00",
-      "finished_at": "2026-12-16T11:59:05+08:00",
+      "started_at": "2026-12-16T13:23:04+08:00",
+      "finished_at": "2026-12-16T13:23:04+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -438,8 +438,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-16T12:56:48+08:00",
-      "finished_at": "2026-12-16T12:56:51+08:00",
+      "started_at": "2026-12-16T13:23:04+08:00",
+      "finished_at": "2026-12-16T13:23:07+08:00",
       "latest_date": "20261209",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -448,8 +448,8 @@
     "sentiment": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-16T11:58:18+08:00",
-      "finished_at": "2026-12-16T11:59:05+08:00",
+      "started_at": "2026-12-16T13:21:58+08:00",
+      "finished_at": "2026-12-16T13:23:04+08:00",
       "error": "DataFetchError(\"A股实时行情失败: 东方财富沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 新浪沪深京A股实时行情: 当前AKShare版本无此接口 | 东方财富沪深A股分市场行情: DataFetchError('数据源返回空表')\")"
     },
     "a_share_universe": {
@@ -462,8 +462,8 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261216",
-      "rows": 77366,
-      "cached_rows": 77366,
+      "rows": 75199,
+      "cached_rows": 75199,
       "covered_stocks": 5312,
       "requested_stocks": 5565,
       "failed_stocks": 253,
@@ -491,7 +491,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600772.SH: KeyError('code')；600705.SH: KeyError('code')；600811.SH: KeyError('code')"
+      "error": "600747.SH: KeyError('code')；600670.SH: KeyError('code')；600656.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -502,7 +502,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-16T13:17:46+08:00",
+  "updated_at": "2026-12-16T13:48:47+08:00",
   "overall_status": "partial",
-  "last_update_mode": "evening"
+  "last_update_mode": "all"
 }
