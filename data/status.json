@@ -79,11 +79,11 @@
     },
     "market": {
       "status": "partial",
-      "rows": 24398,
-      "started_at": "2026-12-17T04:18:35+08:00",
-      "finished_at": "2026-12-17T04:18:57+08:00",
-      "latest_date": "20261216",
-      "total_cached_rows": 34397,
+      "rows": 24402,
+      "started_at": "2026-12-17T10:35:18+08:00",
+      "finished_at": "2026-12-17T10:35:41+08:00",
+      "latest_date": "20261217",
+      "total_cached_rows": 34399,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -171,29 +171,29 @@
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1704,
+          "rows": 1706,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1704,
+          "rows": 1706,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34397
+      "cached_rows": 34399
     },
     "global_macro": {
       "status": "partial",
       "rows": 401,
-      "started_at": "2026-12-17T04:18:57+08:00",
-      "finished_at": "2026-12-17T04:19:44+08:00",
-      "latest_date": "20261214",
-      "total_cached_rows": 30918,
+      "started_at": "2026-12-17T10:35:41+08:00",
+      "finished_at": "2026-12-17T10:36:29+08:00",
+      "latest_date": "20261215",
+      "total_cached_rows": 30920,
       "source_details": {
         "DGS2": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261214",
+          "latest_date": "20261215",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -202,7 +202,7 @@
         "DGS10": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261214",
+          "latest_date": "20261215",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -269,8 +269,8 @@
         }
       },
       "latest_by_series": {
-        "DGS2": "20261214",
-        "DGS10": "20261214",
+        "DGS2": "20261215",
+        "DGS10": "20261215",
         "NET_USD_LIQUIDITY_SOMA": "20261209",
         "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20261209",
         "PCE_YOY": "20260701",
@@ -279,7 +279,7 @@
         "US_PMI_SERVICES": "20261201"
       },
       "note": "DGS2/DGS10独立抓取；美元净流动性支持官方备用源；PCE同比来自BEA NIPA 2.8.4，联邦基金利率来自美联储H.15；美国PMI为S&P Global制造业与服务业公开样本。",
-      "cached_rows": 30918
+      "cached_rows": 30920
     },
     "valuation": {
       "status": "success",
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-17T04:20:30+08:00",
-      "finished_at": "2026-12-17T04:20:30+08:00",
+      "started_at": "2026-12-17T10:36:29+08:00",
+      "finished_at": "2026-12-17T10:36:29+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -505,7 +505,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-17T04:35:25+08:00",
+  "updated_at": "2026-12-17T10:36:38+08:00",
   "overall_status": "partial",
-  "last_update_mode": "all"
+  "last_update_mode": "global"
 }
