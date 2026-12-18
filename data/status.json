@@ -79,11 +79,11 @@
     },
     "market": {
       "status": "partial",
-      "rows": 24412,
-      "started_at": "2026-12-18T01:16:45+08:00",
-      "finished_at": "2026-12-18T01:17:10+08:00",
-      "latest_date": "20261217",
-      "total_cached_rows": 34411,
+      "rows": 24408,
+      "started_at": "2026-12-18T09:35:08+08:00",
+      "finished_at": "2026-12-18T09:35:31+08:00",
+      "latest_date": "20261218",
+      "total_cached_rows": 34413,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -131,69 +131,69 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1750,
+          "rows": 1749,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1750,
+          "rows": 1749,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1750,
+          "rows": 1749,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1750,
+          "rows": 1749,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1750,
+          "rows": 1749,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1750,
+          "rows": 1749,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1750,
+          "rows": 1749,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1750,
+          "rows": 1749,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1705,
+          "rows": 1707,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1705,
+          "rows": 1707,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34411
+      "cached_rows": 34413
     },
     "global_macro": {
       "status": "partial",
-      "rows": 401,
-      "started_at": "2026-12-18T01:17:10+08:00",
-      "finished_at": "2026-12-18T01:17:58+08:00",
-      "latest_date": "20261215",
-      "total_cached_rows": 30920,
+      "rows": 78,
+      "started_at": "2026-12-18T09:35:31+08:00",
+      "finished_at": "2026-12-18T09:36:22+08:00",
+      "latest_date": "20261216",
+      "total_cached_rows": 30924,
       "source_details": {
         "DGS2": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261215",
+          "latest_date": "20261216",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -202,7 +202,7 @@
         "DGS10": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261215",
+          "latest_date": "20261216",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -211,14 +211,14 @@
         "USD_LIQUIDITY": {
           "status": "success",
           "rows": 2,
-          "latest_date": "20261209",
+          "latest_date": "20261216",
           "source": "美联储H.4.1 / 纽约联储逆回购API（FRED备用）",
           "formula": "SOMA口径=WSHOSHO-WDTGAL-RRPONTSYD；总资产口径=WALCL-WDTGAL-RRPONTSYD；统一换算为万亿美元",
           "input_latest_dates": {
-            "WSHOSHO": "20261209",
-            "WALCL": "20261209",
-            "WDTGAL": "20261209",
-            "RRPONTSYD": "20261216"
+            "WSHOSHO": "20261216",
+            "WALCL": "20261216",
+            "WDTGAL": "20261216",
+            "RRPONTSYD": "20261217"
           },
           "input_sources": {
             "WSHOSHO": "Federal Reserve H.4.1 fallback",
@@ -245,13 +245,11 @@
         },
         "PCE_YOY": {
           "status": "failed",
-          "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+          "error": "DataFetchError('PCE与联邦基金利率均抓取失败: {\\'PCE_YOY\\': {\\'status\\': \\'failed\\', \\'error\\': \"JSONDecodeError(\\'Expecting value: line 1 column 1 (char 0)\\')\"}, \\'FEDFUNDS\\': {\\'status\\': \\'failed\\', \\'error\\': \"DataFetchError(\\'美联储H.15没有返回CSV\\')\"}}')"
         },
         "FEDFUNDS": {
-          "status": "success",
-          "rows": 323,
-          "latest_date": "20261101",
-          "source": "美联储H.15月度数据包"
+          "status": "failed",
+          "error": "DataFetchError('PCE与联邦基金利率均抓取失败: {\\'PCE_YOY\\': {\\'status\\': \\'failed\\', \\'error\\': \"JSONDecodeError(\\'Expecting value: line 1 column 1 (char 0)\\')\"}, \\'FEDFUNDS\\': {\\'status\\': \\'failed\\', \\'error\\': \"DataFetchError(\\'美联储H.15没有返回CSV\\')\"}}')"
         },
         "US_PMI_MANUFACTURING": {
           "status": "success",
@@ -269,17 +267,17 @@
         }
       },
       "latest_by_series": {
-        "DGS2": "20261215",
-        "DGS10": "20261215",
-        "NET_USD_LIQUIDITY_SOMA": "20261209",
-        "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20261209",
+        "DGS2": "20261216",
+        "DGS10": "20261216",
+        "NET_USD_LIQUIDITY_SOMA": "20261216",
+        "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20261216",
         "PCE_YOY": "20260701",
         "FEDFUNDS": "20261101",
         "US_PMI_MANUFACTURING": "20261201",
         "US_PMI_SERVICES": "20261201"
       },
       "note": "DGS2/DGS10独立抓取；美元净流动性支持官方备用源；PCE同比来自BEA NIPA 2.8.4，联邦基金利率来自美联储H.15；美国PMI为S&P Global制造业与服务业公开样本。",
-      "cached_rows": 30920
+      "cached_rows": 30924
     },
     "valuation": {
       "status": "success",
@@ -396,8 +394,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-18T01:18:38+08:00",
-      "finished_at": "2026-12-18T01:18:38+08:00",
+      "started_at": "2026-12-18T09:36:22+08:00",
+      "finished_at": "2026-12-18T09:36:22+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -505,7 +503,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-18T01:44:03+08:00",
+  "updated_at": "2026-12-18T09:36:34+08:00",
   "overall_status": "partial",
-  "last_update_mode": "all"
+  "last_update_mode": "global"
 }
