@@ -58,7 +58,7 @@
       "status": "ok"
     },
     "global_macro.csv": {
-      "rows": 30924,
+      "rows": 30926,
       "columns": [
         "trade_date",
         "series",
