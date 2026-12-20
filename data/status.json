@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 176,
-      "started_at": "2026-12-20T16:01:21+08:00",
-      "finished_at": "2026-12-20T16:01:51+08:00",
+      "started_at": "2026-12-20T23:49:28+08:00",
+      "finished_at": "2026-12-20T23:50:08+08:00",
       "latest_date": "202611",
       "total_cached_rows": 176,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 62,
-      "started_at": "2026-12-20T16:01:51+08:00",
-      "finished_at": "2026-12-20T16:01:53+08:00",
+      "started_at": "2026-12-20T23:50:08+08:00",
+      "finished_at": "2026-12-20T23:50:10+08:00",
       "latest_date": "20261218",
       "total_cached_rows": 5081,
       "source_details": {
@@ -438,8 +438,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-19T23:36:48+08:00",
-      "finished_at": "2026-12-19T23:36:51+08:00",
+      "started_at": "2026-12-20T23:50:10+08:00",
+      "finished_at": "2026-12-20T23:50:13+08:00",
       "latest_date": "20261209",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -464,9 +464,9 @@
     },
     "messages": {
       "status": "partial",
-      "latest_date": "20261220",
-      "rows": 76317,
-      "cached_rows": 76317,
+      "latest_date": "20261221",
+      "rows": 76360,
+      "cached_rows": 76360,
       "covered_stocks": 5311,
       "requested_stocks": 5565,
       "failed_stocks": 254,
@@ -494,7 +494,7 @@
         "000569.SZ"
       ],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600762.SH: KeyError('code')；600672.SH: KeyError('code')；600781.SH: KeyError('code')"
+      "error": "600669.SH: KeyError('code')；600680.SH: KeyError('code')；600677.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -505,7 +505,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-20T16:02:04+08:00",
+  "updated_at": "2026-12-21T00:11:19+08:00",
   "overall_status": "partial",
-  "last_update_mode": "macro"
+  "last_update_mode": "evening"
 }

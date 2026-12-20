@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 11:21:09+08:00",
+  "updated_at": "2026-12-21 00:11:10+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -108,6 +108,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-4b38ce6086d78eba",
+      "category": "重大新闻",
+      "title": "全球央行加息节奏分化，2027资产配置转向 利率压顶、买盘托底：黄金2027年“磨底”行情怎么走 年终盘点 2315 昨天 22:51",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498482.html",
+      "published_at": "2026-12-21",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-b89e7cd788bc1799",
+      "category": "重大新闻",
+      "title": "1元红线压顶、2只ST股锁定面值退市，年末保壳与撬板同步上演 \"死亡螺旋\" 逼近年末，ST股批量闪崩 1571 昨天 21:57",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498410.html",
+      "published_at": "2026-12-21",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-2c54f194ddcb82f3",
+      "category": "重大新闻",
+      "title": "百胜智能投资私募产品遭遇兑付危机 逾期本金超去年全年净利 从2023年起，友山基金屡次因合规问题被监管处罚，百胜智能仍持续认购产品？ 2005 昨天 20:42",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498389.html",
+      "published_at": "2026-12-21",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-c76ad16525fd81a5",
+      "category": "重大新闻",
+      "title": "中天证券罕见现身IPO市场，带着浪马轮胎“闯关” 年末迎来一波IPO受理小高峰 IPO周报 2067 昨天 20:20",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498428.html",
+      "published_at": "2026-12-21",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-363df145b8119467",
+      "category": "重大新闻",
+      "title": "香港证监会原主席梁定邦：金融业应用人工智能，需警惕模型“黑箱”与“羊群效应” 在梁定邦看来，2027年可能是非常关键的一年。随着人工智能进一步演进，如何在风险事",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498424.html",
+      "published_at": "2026-12-21",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-6799994150dbd7f7",
       "category": "重大新闻",
@@ -1717,76 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-c3322f9587fa6e95",
-      "category": "重大新闻",
-      "title": "一周IPO“三进三出”：力玄运动转战深主板，威邦运动“二进宫”告败 年末，A股市场新增受理IPO申请的数量有所增加。12月7日～12月13日当周，沪深北交易所便",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103480121.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-b5a71a62bc31220e",
-      "category": "重大新闻",
-      "title": "目标估值约1.67万亿，DeepSeek上市传闻引发概念股躁动 万亿市值的大模型“巨无霸”要来了吗？ 22496 昨天 20:22",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103480120.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-c81f3870e97fe54b",
-      "category": "重大新闻",
-      "title": "机构论后市丨年底阶段建议等待海外压力测试落地；重点关注三方面配置机会 A股后市怎么走？看看机构怎么说。 2315 1小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103480079.html",
-      "published_at": "2026-12-13",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-13ccfee2e939da7a",
-      "category": "重大新闻",
-      "title": "国泰君安国际前高层涉洗黑钱2100万港元被起诉 经深入调查，廉署已于12月10日落案起诉一名证券行高层人员、其妻子及另外两名同党，控告他们涉嫌清洗犯罪得益共逾2",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103480061.html",
-      "published_at": "2026-12-13",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-048acf5a60aad533",
-      "category": "重大新闻",
-      "title": "A股重要调整，明起实施 根据指数编制规则，深圳证券交易所、深圳证券信息有限公司（下称“深证信息”）决定于2026年12月14日对深证成指、创业板指、深证100、",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103479931.html",
-      "published_at": "2026-12-13",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-20 11:21:09+08:00",
+  "last_checked_at": "2026-12-21 00:11:10+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 76317,
+    "rows": 76360,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
     "news_symbols_with_items": 5518,
-    "notice_rows": 39276,
-    "stock_news_rows": 37041,
+    "notice_rows": 39278,
+    "stock_news_rows": 37082,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
