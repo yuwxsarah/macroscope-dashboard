@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 00:00:54+08:00",
+  "updated_at": "2026-12-20 11:21:09+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -109,9 +109,23 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-6799994150dbd7f7",
+      "category": "重大新闻",
+      "title": "下周关注丨12月LPR报价将出炉，这些投资机会最靠谱 成品油将迎来调价窗口；多个产业大会将陆续召开；两只上证REITs指数将发布。 4950 1小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498173.html",
+      "published_at": "2026-12-20",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-1802addc605ae13d",
       "category": "重大新闻",
-      "title": "沪市REITs迎统一“标尺”，两只上证REITs指数将发布 上证REITs全收益指数和上证REITs价格指数将于2026年12月21日正式发布。 8856 昨天",
+      "title": "沪市REITs迎统一“标尺”，两只上证REITs指数将发布 上证REITs全收益指数和上证REITs价格指数将于2026年12月21日正式发布。 9383 12",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103497594.html",
@@ -143,6 +157,34 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103497357.html",
+      "published_at": "2026-12-20",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-f6d85d3c4d896a74",
+      "category": "重大新闻",
+      "title": "“930新规”落地近三月：4家投顾集中领罚，平台与机构两端同步收口 《金融产品网络营销管理办法》实施将满三个月，合规账单开始集中兑现。 18807 12-18 ",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103497342.html",
+      "published_at": "2026-12-20",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-1802addc605ae13d",
+      "category": "重大新闻",
+      "title": "沪市REITs迎统一“标尺”，两只上证REITs指数将发布 上证REITs全收益指数和上证REITs价格指数将于2026年12月21日正式发布。 8856 昨天",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103497594.html",
       "published_at": "2026-12-20",
       "symbols": [
         "A股"
@@ -1745,48 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-05c7cd301609443a",
-      "category": "重大新闻",
-      "title": "下周关注丨11月份国民经济运行情况将公布，这些投资机会最靠谱 11月份国民经济运行情况将公布；多条指数编制方案将修订实施；多个产业大会将陆续召开...... 9",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103479921.html",
-      "published_at": "2026-12-13",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-e210a079f3c45cc0",
-      "category": "重大新闻",
-      "title": "又领“四件套”！晶华微造假上市四年案发，证监会官宣“处罚、冻结、移送、赔付” 造假上市科创板4年后，半导体公司晶华微（688130.SH）将被监管重罚。因涉嫌欺",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103479846.html",
-      "published_at": "2026-12-13",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-05c7cd301609443a",
-      "category": "重大新闻",
-      "title": "下周关注丨11月份国民经济运行情况将公布，这些投资机会最靠谱 11月份国民经济运行情况将公布；多条指数编制方案将修订实施；多个产业大会将陆续召开...... 3",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103479921.html",
-      "published_at": "2026-12-13",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-20 00:00:54+08:00",
+  "last_checked_at": "2026-12-20 11:21:09+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 76648,
-    "covered_stocks": 5312,
+    "rows": 76317,
+    "covered_stocks": 5311,
     "requested_stocks": 5565,
-    "failed_stocks": 253,
-    "coverage_rate": 0.9545,
-    "news_symbols_with_items": 5524,
-    "notice_rows": 39028,
-    "stock_news_rows": 37620,
+    "failed_stocks": 254,
+    "coverage_rate": 0.9544,
+    "news_symbols_with_items": 5518,
+    "notice_rows": 39276,
+    "stock_news_rows": 37041,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
