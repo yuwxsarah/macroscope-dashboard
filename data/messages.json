@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 11:43:17+08:00",
+  "updated_at": "2026-12-22 01:13:49+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -108,6 +108,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-c34bfb658b2d65af",
+      "category": "重大新闻",
+      "title": "合作十余年也要 “分手” ，年末A股审计机构密集更替 本月初，证监会明确，将“督促引导长期未更换会计师事务所的上市公司主动开展审计轮换”纳入公司治理专项行动。 ",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103500130.html",
+      "published_at": "2026-12-22",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-eaf495d65e816d6f",
+      "category": "重大新闻",
+      "title": "从745只到46只： 2026年科技股翻倍行情的潮起潮落 打江山易，守江山难 5260 昨天 20:21",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103500092.html",
+      "published_at": "2026-12-22",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-0e1b9c737b72aa30",
+      "category": "重大新闻",
+      "title": "债基赎回追踪：扎堆上调净值精度，部分机构现预防性赎回 多债基上调净值精度，年末会否撞上“赎回潮”？ 2346 昨天 20:14",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103500069.html",
+      "published_at": "2026-12-22",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-792debc8ab43f6ff",
+      "category": "重大新闻",
+      "title": "晚间公告丨12月21日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 24945 昨天 19:15",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103499888.html",
+      "published_at": "2026-12-22",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-5c2ebcd2994929c4",
+      "category": "重大新闻",
+      "title": "智谱、Minimax连续暴涨，都是沾了Anthropic的光？｜市场观察 Anthropic翻倍带动全球大模型个股上涨。 6 2439 昨天 18:54",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103499913.html",
+      "published_at": "2026-12-22",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-6fb729c7bf9f704c",
       "category": "重大新闻",
@@ -1717,76 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-04471dc3e74c9db7",
-      "category": "重大新闻",
-      "title": "多项底部信号显现，生猪板块股价和肉价分化了 消费轮动之际，猪肉板块12月跑赢主要股指。 22031 昨天 21:03",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103481943.html",
-      "published_at": "2026-12-15",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-2b6df2176bb7219f",
-      "category": "重大新闻",
-      "title": "五年成交800亿元，碳市场如何从“有价”走向“有效” “希望碳价逐渐成为一种普通而重要的经济参数，持续进入生产、投资、融资和贸易决策。” 6035 昨天 20:",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103481804.html",
-      "published_at": "2026-12-15",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-2b6df2176bb7219f",
-      "category": "重大新闻",
-      "title": "五年成交800亿元，碳市场如何从“有价”走向“有效” “希望碳价逐渐成为一种普通而重要的经济参数，持续进入生产、投资、融资和贸易决策。” 1分钟前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103481804.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f7d83e22997eb584",
-      "category": "重大新闻",
-      "title": "稳市要“积极有为”！中央财办明确多部门协同稳市，证监会表态“全力守护”稳定大局 “关键时刻该出手时就出手，及时阻断外部市场风险冲击。”中央财办有关负责人12月1",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103481730.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-fccad20ab0f9b62d",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月14日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 14126 1小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103481647.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-21 11:43:17+08:00",
+  "last_checked_at": "2026-12-22 01:13:49+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 74849,
+    "rows": 75766,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
-    "news_symbols_with_items": 5509,
-    "notice_rows": 38171,
-    "stock_news_rows": 36678,
+    "news_symbols_with_items": 5518,
+    "notice_rows": 38504,
+    "stock_news_rows": 37262,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
