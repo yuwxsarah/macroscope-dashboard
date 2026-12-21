@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 00:11:10+08:00",
+  "updated_at": "2026-12-21 11:43:17+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -108,6 +108,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-6fb729c7bf9f704c",
+      "category": "重大新闻",
+      "title": "创业板指涨0.24%，量子科技概念活跃 盘面上，AI安全、网络安全概念走强。 1912 1小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498858.html",
+      "published_at": "2026-12-21",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-c71aa2bfe28e010f",
+      "category": "重大新闻",
+      "title": "盘前必读丨证监会召开专家企业家座谈会；韩文秀最新发声 机构认为，短期行情更偏向震荡轮动、结构性再平衡。 28293 3小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498538.html",
+      "published_at": "2026-12-21",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-4b38ce6086d78eba",
+      "category": "重大新闻",
+      "title": "全球央行加息节奏分化，2027资产配置转向 利率压顶、买盘托底：黄金2027年“磨底”行情怎么走 年终盘点 32385 昨天 22:51",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498482.html",
+      "published_at": "2026-12-21",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-b89e7cd788bc1799",
+      "category": "重大新闻",
+      "title": "1元红线压顶、2只ST股锁定面值退市，年末保壳与撬板同步上演 \"死亡螺旋\" 逼近年末，ST股批量闪崩 10933 昨天 21:57",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498410.html",
+      "published_at": "2026-12-21",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-2c54f194ddcb82f3",
+      "category": "重大新闻",
+      "title": "百胜智能投资私募产品遭遇兑付危机 逾期本金超去年全年净利 从2023年起，友山基金屡次因合规问题被监管处罚，百胜智能仍持续认购产品？ 8174 昨天 20:42",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103498389.html",
+      "published_at": "2026-12-21",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-4b38ce6086d78eba",
       "category": "重大新闻",
@@ -1717,76 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-aa1b928eb26073bf",
-      "category": "重大新闻",
-      "title": "观望升温？ 1571 1小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103481609.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-8e2433b983b625f5",
-      "category": "重大新闻",
-      "title": "龙虎榜丨机构今日买入这19股，卖出九安医疗1.49亿元 共35只个股出现了机构的身影。 4082 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103481570.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f95efe0c6f24568e",
-      "category": "重大新闻",
-      "title": "A股四大股指集体高开，游戏板块走强 盘面上，游戏、华为昇腾、ChatGPT板块走强。 2656 43分钟前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103480522.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-06cc58bb7eb6e800",
-      "category": "重大新闻",
-      "title": "盘前必读丨A股多只重要指数样本调整；证监会严查晶华微财务造假 机构认为，提高配置积极性，重视成长资产弹性与消费相对优势。 27518 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103480261.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-b1944a6880917938",
-      "category": "重大新闻",
-      "title": "多方呵护资本市场，稳市部署转向制度化 A股内在稳定性有望持续增强。 33873 昨天 21:35",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103480155.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-21 00:11:10+08:00",
+  "last_checked_at": "2026-12-21 11:43:17+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 76360,
+    "rows": 74849,
     "covered_stocks": 5311,
     "requested_stocks": 5565,
     "failed_stocks": 254,
     "coverage_rate": 0.9544,
-    "news_symbols_with_items": 5518,
-    "notice_rows": 39278,
-    "stock_news_rows": 37082,
+    "news_symbols_with_items": 5509,
+    "notice_rows": 38171,
+    "stock_news_rows": 36678,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
