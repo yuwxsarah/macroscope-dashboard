@@ -79,11 +79,11 @@
     },
     "market": {
       "status": "partial",
-      "rows": 24450,
-      "started_at": "2026-12-23T10:38:38+08:00",
-      "finished_at": "2026-12-23T10:39:01+08:00",
+      "rows": 24458,
+      "started_at": "2026-12-23T22:56:33+08:00",
+      "finished_at": "2026-12-23T22:56:56+08:00",
       "latest_date": "20261223",
-      "total_cached_rows": 34456,
+      "total_cached_rows": 34468,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -131,42 +131,42 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1752,
+          "rows": 1753,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1752,
+          "rows": 1753,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1752,
+          "rows": 1753,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1752,
+          "rows": 1753,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1752,
+          "rows": 1753,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1752,
+          "rows": 1753,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1752,
+          "rows": 1753,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1752,
+          "rows": 1753,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
@@ -180,7 +180,7 @@
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34456
+      "cached_rows": 34468
     },
     "global_macro": {
       "status": "partial",
@@ -283,30 +283,30 @@
     },
     "valuation": {
       "status": "success",
-      "rows": 9829,
-      "started_at": "2026-12-22T23:02:39+08:00",
-      "finished_at": "2026-12-22T23:03:37+08:00",
-      "latest_date": "20261222",
-      "total_cached_rows": 28719,
+      "rows": 9833,
+      "started_at": "2026-12-23T22:56:56+08:00",
+      "finished_at": "2026-12-23T22:57:45+08:00",
+      "latest_date": "20261223",
+      "total_cached_rows": 28726,
       "indices": {
         "000001.SH": {
           "status": "success",
-          "rows": 2421,
+          "rows": 2422,
           "source": "东方财富估值分析公开接口"
         },
         "399001.SZ": {
           "status": "success",
-          "rows": 2421,
+          "rows": 2422,
           "source": "东方财富估值分析公开接口"
         },
         "399006.SZ": {
           "status": "success",
-          "rows": 2421,
+          "rows": 2422,
           "source": "东方财富估值分析公开接口"
         },
         "000688.SH": {
           "status": "success",
-          "rows": 1801,
+          "rows": 1802,
           "source": "东方财富估值分析公开接口"
         },
         "000016.SH": {
@@ -326,15 +326,15 @@
         }
       },
       "latest_by_index": {
-        "000001.SH": "20261222",
-        "399001.SZ": "20261222",
-        "399006.SZ": "20261222",
-        "000688.SH": "20261222",
-        "000016.SH": "20261222",
-        "000300.SH": "20261222",
-        "000905.SH": "20261222"
+        "000001.SH": "20261223",
+        "399001.SZ": "20261223",
+        "399006.SZ": "20261223",
+        "000688.SH": "20261223",
+        "000016.SH": "20261223",
+        "000300.SH": "20261223",
+        "000905.SH": "20261223"
       },
-      "cached_rows": 28719
+      "cached_rows": 28726
     },
     "crowding": {
       "status": "success",
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-23T10:39:51+08:00",
-      "finished_at": "2026-12-23T10:39:51+08:00",
+      "started_at": "2026-12-23T22:58:51+08:00",
+      "finished_at": "2026-12-23T22:58:51+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -448,8 +448,8 @@
     "sentiment": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-23T18:50:50+08:00",
-      "finished_at": "2026-12-23T18:51:54+08:00",
+      "started_at": "2026-12-23T22:57:45+08:00",
+      "finished_at": "2026-12-23T22:58:51+08:00",
       "error": "DataFetchError(\"A股实时行情失败: 东方财富沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 新浪沪深京A股实时行情: 当前AKShare版本无此接口 | 东方财富沪深A股分市场行情: DataFetchError('数据源返回空表')\")"
     },
     "a_share_universe": {
@@ -462,36 +462,15 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261223",
-      "rows": 78034,
-      "cached_rows": 78034,
-      "covered_stocks": 5311,
+      "rows": 73724,
+      "cached_rows": 73724,
+      "covered_stocks": 5565,
       "requested_stocks": 5565,
-      "failed_stocks": 254,
-      "coverage_rate": 0.9544,
-      "failed_symbols_sample": [
-        "000003.SZ",
-        "000005.SZ",
-        "000013.SZ",
-        "000018.SZ",
-        "000024.SZ",
-        "000033.SZ",
-        "000046.SZ",
-        "000047.SZ",
-        "000150.SZ",
-        "000405.SZ",
-        "000406.SZ",
-        "000412.SZ",
-        "000416.SZ",
-        "000502.SZ",
-        "000508.SZ",
-        "000515.SZ",
-        "000540.SZ",
-        "000542.SZ",
-        "000562.SZ",
-        "000569.SZ"
-      ],
+      "failed_stocks": 0,
+      "coverage_rate": 1.0,
+      "failed_symbols_sample": [],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600695.SH: KeyError('code')；600680.SH: KeyError('code')；600677.SH: KeyError('code')"
+      "error": "20261209: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))；20261205: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))；20261203: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))"
     },
     "market_tracking": {
       "status": "success",
@@ -502,7 +481,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-23T18:52:04+08:00",
+  "updated_at": "2026-12-23T23:27:42+08:00",
   "overall_status": "partial",
-  "last_update_mode": "snapshot"
+  "last_update_mode": "close"
 }
