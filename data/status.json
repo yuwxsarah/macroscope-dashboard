@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 176,
-      "started_at": "2026-12-24T01:32:53+08:00",
-      "finished_at": "2026-12-24T01:33:17+08:00",
+      "started_at": "2026-12-24T01:53:07+08:00",
+      "finished_at": "2026-12-24T01:53:32+08:00",
       "latest_date": "202611",
       "total_cached_rows": 176,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 61,
-      "started_at": "2026-12-24T01:33:17+08:00",
-      "finished_at": "2026-12-24T01:33:18+08:00",
+      "started_at": "2026-12-24T01:53:32+08:00",
+      "finished_at": "2026-12-24T01:53:32+08:00",
       "latest_date": "20261223",
       "total_cached_rows": 5084,
       "source_details": {
@@ -80,8 +80,8 @@
     "market": {
       "status": "partial",
       "rows": 24456,
-      "started_at": "2026-12-23T23:59:52+08:00",
-      "finished_at": "2026-12-24T00:00:16+08:00",
+      "started_at": "2026-12-24T01:53:32+08:00",
+      "finished_at": "2026-12-24T01:53:54+08:00",
       "latest_date": "20261223",
       "total_cached_rows": 34468,
       "symbols": {
@@ -185,8 +185,8 @@
     "global_macro": {
       "status": "partial",
       "rows": 401,
-      "started_at": "2026-12-23T10:39:01+08:00",
-      "finished_at": "2026-12-23T10:39:51+08:00",
+      "started_at": "2026-12-24T01:53:54+08:00",
+      "finished_at": "2026-12-24T01:54:42+08:00",
       "latest_date": "20261221",
       "total_cached_rows": 30930,
       "source_details": {
@@ -284,8 +284,8 @@
     "valuation": {
       "status": "success",
       "rows": 9833,
-      "started_at": "2026-12-24T00:00:16+08:00",
-      "finished_at": "2026-12-24T00:01:08+08:00",
+      "started_at": "2026-12-24T01:54:42+08:00",
+      "finished_at": "2026-12-24T01:55:18+08:00",
       "latest_date": "20261223",
       "total_cached_rows": 28726,
       "indices": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-24T00:01:08+08:00",
-      "finished_at": "2026-12-24T00:01:08+08:00",
+      "started_at": "2026-12-24T01:55:18+08:00",
+      "finished_at": "2026-12-24T01:55:19+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -438,8 +438,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-24T01:33:18+08:00",
-      "finished_at": "2026-12-24T01:33:21+08:00",
+      "started_at": "2026-12-24T01:55:19+08:00",
+      "finished_at": "2026-12-24T01:55:22+08:00",
       "latest_date": "20261217",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -448,8 +448,8 @@
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-24T00:01:08+08:00",
-      "finished_at": "2026-12-24T00:01:08+08:00",
+      "started_at": "2026-12-24T01:55:18+08:00",
+      "finished_at": "2026-12-24T01:55:18+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 63,
       "skipped": true,
@@ -465,8 +465,8 @@
     "messages": {
       "status": "success",
       "latest_date": "20261224",
-      "rows": 78502,
-      "cached_rows": 78502,
+      "rows": 78503,
+      "cached_rows": 78503,
       "covered_stocks": 5565,
       "requested_stocks": 5565,
       "failed_stocks": 0,
@@ -484,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-24T01:49:12+08:00",
+  "updated_at": "2026-12-24T02:09:53+08:00",
   "overall_status": "partial",
-  "last_update_mode": "evening"
+  "last_update_mode": "all"
 }
