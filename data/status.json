@@ -463,17 +463,17 @@
       "source": "东方财富行情中心代码列表"
     },
     "messages": {
-      "status": "partial",
+      "status": "success",
       "latest_date": "20261224",
-      "rows": 75687,
-      "cached_rows": 75687,
+      "rows": 78499,
+      "cached_rows": 78499,
       "covered_stocks": 5565,
       "requested_stocks": 5565,
       "failed_stocks": 0,
       "coverage_rate": 1.0,
       "failed_symbols_sample": [],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "20261215: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))"
+      "error": null
     },
     "market_tracking": {
       "status": "success",
@@ -484,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-24T00:22:40+08:00",
+  "updated_at": "2026-12-24T00:45:12+08:00",
   "overall_status": "partial",
   "last_update_mode": "close"
 }
