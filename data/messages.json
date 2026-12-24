@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 23:25:01+08:00",
+  "updated_at": "2026-12-25 00:15:24+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -111,11 +111,11 @@
     {
       "id": "auto-yicai-778835b8b5e0e6f3",
       "category": "重大新闻",
-      "title": "上交所优化REITs发行交易机制，配套推进REITs ETF、纳入沪深港通 “推动市场从‘重发行’向‘发行与持续运营并重’转变。” 23分钟前",
+      "title": "上交所优化REITs发行交易机制，配套推进REITs ETF、纳入沪深港通 “推动市场从‘重发行’向‘发行与持续运营并重’转变。” 920 昨天 22:57",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103506056.html",
-      "published_at": "2026-12-24",
+      "published_at": "2026-12-25",
       "symbols": [
         "A股"
       ],
@@ -129,6 +129,62 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103506051.html",
+      "published_at": "2026-12-25",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-fa048a98566f4e8d",
+      "category": "重大新闻",
+      "title": "从“谁又翻倍”到“八成还亏着”，主动权益基金的冰火一年 冠军悬念渐明，基金排名战为何不再是年末焦点 2346 昨天 20:35",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103505805.html",
+      "published_at": "2026-12-25",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-6da5f6e3ed490de8",
+      "category": "重大新闻",
+      "title": "主力资金净流出、ETF持续吸筹，A股资金分化释放何种信号 触发反弹的条件有哪些？ 2501 昨天 20:31",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103505892.html",
+      "published_at": "2026-12-25",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-fdcc2cd0d20df5bf",
+      "category": "重大新闻",
+      "title": "协同稳市！潘功胜与吴清罕见“举行会谈”，深入讨论提供充足流动性保障等 罕见 5 18652 昨天 19:10",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103505715.html",
+      "published_at": "2026-12-25",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-778835b8b5e0e6f3",
+      "category": "重大新闻",
+      "title": "上交所优化REITs发行交易机制，配套推进REITs ETF、纳入沪深港通 “推动市场从‘重发行’向‘发行与持续运营并重’转变。” 23分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103506056.html",
       "published_at": "2026-12-24",
       "symbols": [
         "A股"
@@ -1731,62 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-6fa05567ababd51b",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月16日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 9 22837 昨天 18:55",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493630.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-16095055b142dfb5",
-      "category": "重大新闻",
-      "title": "龙虎榜丨机构今日买入这14股，卖出中京电子1.18亿元 共29只个股出现了机构的身影。 7 4237 昨天 18:06",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493519.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-48d7e9e51492c2a5",
-      "category": "重大新闻",
-      "title": "一边调仓腾挪一边深耕调研，机构年末筹码向何处集结 从股东名册到调研纪要，震荡收官阶段机构在忙什么 3493 昨天 20:55",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493849.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-0cc1bfdaa2fbcb85",
-      "category": "重大新闻",
-      "title": "2026年千元股浮沉录：从5只同框到茅台独守，AI热度退潮 上半年平均每88天诞生一只千元股，下半年悉数跌破千元 5818 昨天 20:51",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493844.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-24 23:25:01+08:00",
+  "last_checked_at": "2026-12-25 00:15:24+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 79760,
+    "rows": 79077,
     "covered_stocks": 5565,
     "requested_stocks": 5565,
     "failed_stocks": 0,
     "coverage_rate": 1.0,
-    "news_symbols_with_items": 5534,
+    "news_symbols_with_items": 5531,
     "notice_rows": 41344,
-    "stock_news_rows": 38416,
+    "stock_news_rows": 37733,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
