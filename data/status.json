@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 176,
-      "started_at": "2026-12-25T16:58:00+08:00",
-      "finished_at": "2026-12-25T16:58:30+08:00",
+      "started_at": "2026-12-26T01:23:53+08:00",
+      "finished_at": "2026-12-26T01:24:19+08:00",
       "latest_date": "202611",
       "total_cached_rows": 176,
       "source_details": {
@@ -47,10 +47,10 @@
     "liquidity": {
       "status": "partial",
       "rows": 61,
-      "started_at": "2026-12-25T16:58:30+08:00",
-      "finished_at": "2026-12-25T16:58:31+08:00",
-      "latest_date": "20261224",
-      "total_cached_rows": 5085,
+      "started_at": "2026-12-26T01:24:19+08:00",
+      "finished_at": "2026-12-26T01:24:20+08:00",
+      "latest_date": "20261225",
+      "total_cached_rows": 5086,
       "source_details": {
         "shibor_on": {
           "status": "failed",
@@ -59,9 +59,9 @@
         "dr": {
           "status": "success",
           "rows": 61,
-          "latest_date": "20261224",
-          "dr001_pct": 1.2277,
-          "dr007_pct": 1.2577,
+          "latest_date": "20261225",
+          "dr001_pct": null,
+          "dr007_pct": 1.2935,
           "urls_used": [
             "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/currency/prr-chrt.csv"
           ],
@@ -71,11 +71,11 @@
       },
       "latest_by_series": {
         "dr001_pct": "20261224",
-        "dr007_pct": "20261224",
+        "dr007_pct": "20261225",
         "shibor_on_pct": "20261113"
       },
       "note": "DR来自中国货币网，严格不以FDR替代。",
-      "cached_rows": 5085
+      "cached_rows": 5086
     },
     "market": {
       "status": "partial",
@@ -438,8 +438,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-25T01:46:36+08:00",
-      "finished_at": "2026-12-25T01:46:40+08:00",
+      "started_at": "2026-12-26T01:24:20+08:00",
+      "finished_at": "2026-12-26T01:24:23+08:00",
       "latest_date": "20261217",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -460,17 +460,17 @@
       "source": "东方财富行情中心代码列表"
     },
     "messages": {
-      "status": "partial",
+      "status": "success",
       "latest_date": "20261226",
-      "rows": 76993,
-      "cached_rows": 76993,
+      "rows": 79226,
+      "cached_rows": 79226,
       "covered_stocks": 5565,
       "requested_stocks": 5565,
       "failed_stocks": 0,
       "coverage_rate": 1.0,
       "failed_symbols_sample": [],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "20261214: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))；20261126: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))"
+      "error": null
     },
     "market_tracking": {
       "status": "success",
@@ -481,7 +481,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-26T00:46:45+08:00",
+  "updated_at": "2026-12-26T01:40:07+08:00",
   "overall_status": "partial",
-  "last_update_mode": "close"
+  "last_update_mode": "evening"
 }
