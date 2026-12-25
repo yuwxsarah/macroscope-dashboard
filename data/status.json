@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 176,
-      "started_at": "2026-12-26T01:23:53+08:00",
-      "finished_at": "2026-12-26T01:24:19+08:00",
+      "started_at": "2026-12-26T01:42:01+08:00",
+      "finished_at": "2026-12-26T01:42:39+08:00",
       "latest_date": "202611",
       "total_cached_rows": 176,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 61,
-      "started_at": "2026-12-26T01:24:19+08:00",
-      "finished_at": "2026-12-26T01:24:20+08:00",
+      "started_at": "2026-12-26T01:42:39+08:00",
+      "finished_at": "2026-12-26T01:42:40+08:00",
       "latest_date": "20261225",
       "total_cached_rows": 5086,
       "source_details": {
@@ -80,8 +80,8 @@
     "market": {
       "status": "partial",
       "rows": 24484,
-      "started_at": "2026-12-25T23:58:20+08:00",
-      "finished_at": "2026-12-25T23:58:44+08:00",
+      "started_at": "2026-12-26T01:42:40+08:00",
+      "finished_at": "2026-12-26T01:43:01+08:00",
       "latest_date": "20261224",
       "total_cached_rows": 34482,
       "symbols": {
@@ -185,8 +185,8 @@
     "global_macro": {
       "status": "partial",
       "rows": 401,
-      "started_at": "2026-12-25T10:41:21+08:00",
-      "finished_at": "2026-12-25T10:42:09+08:00",
+      "started_at": "2026-12-26T01:43:01+08:00",
+      "finished_at": "2026-12-26T01:43:50+08:00",
       "latest_date": "20261222",
       "total_cached_rows": 30932,
       "source_details": {
@@ -284,8 +284,8 @@
     "valuation": {
       "status": "success",
       "rows": 9841,
-      "started_at": "2026-12-25T23:58:44+08:00",
-      "finished_at": "2026-12-25T23:59:27+08:00",
+      "started_at": "2026-12-26T01:43:50+08:00",
+      "finished_at": "2026-12-26T01:44:30+08:00",
       "latest_date": "20261225",
       "total_cached_rows": 28740,
       "indices": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-26T00:00:43+08:00",
-      "finished_at": "2026-12-26T00:00:43+08:00",
+      "started_at": "2026-12-26T01:44:30+08:00",
+      "finished_at": "2026-12-26T01:44:30+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -438,19 +438,22 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-26T01:24:20+08:00",
-      "finished_at": "2026-12-26T01:24:23+08:00",
+      "started_at": "2026-12-26T01:44:30+08:00",
+      "finished_at": "2026-12-26T01:44:33+08:00",
       "latest_date": "20261217",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
       "cached_rows": 300
     },
     "sentiment": {
-      "status": "failed",
+      "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-25T23:59:27+08:00",
-      "finished_at": "2026-12-26T00:00:43+08:00",
-      "error": "DataFetchError(\"A股实时行情失败: 东方财富沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 新浪沪深京A股实时行情: 当前AKShare版本无此接口 | 东方财富沪深A股分市场行情: DataFetchError('数据源返回空表')\")"
+      "started_at": "2026-12-26T01:44:30+08:00",
+      "finished_at": "2026-12-26T01:44:30+08:00",
+      "latest_date": "20261127",
+      "total_cached_rows": 63,
+      "skipped": true,
+      "note": "非A股交易时段，继续展示上一次成功快照。"
     },
     "a_share_universe": {
       "status": "success",
@@ -462,8 +465,8 @@
     "messages": {
       "status": "success",
       "latest_date": "20261226",
-      "rows": 79226,
-      "cached_rows": 79226,
+      "rows": 79229,
+      "cached_rows": 79229,
       "covered_stocks": 5565,
       "requested_stocks": 5565,
       "failed_stocks": 0,
@@ -481,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-26T01:40:07+08:00",
+  "updated_at": "2026-12-26T02:01:13+08:00",
   "overall_status": "partial",
-  "last_update_mode": "evening"
+  "last_update_mode": "all"
 }
