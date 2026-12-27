@@ -465,8 +465,8 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261227",
-      "rows": 76777,
-      "cached_rows": 76777,
+      "rows": 76778,
+      "cached_rows": 76778,
       "covered_stocks": 5565,
       "requested_stocks": 5565,
       "failed_stocks": 0,
@@ -484,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-27T09:44:08+08:00",
+  "updated_at": "2026-12-27T12:01:22+08:00",
   "overall_status": "partial",
   "last_update_mode": "global"
 }
