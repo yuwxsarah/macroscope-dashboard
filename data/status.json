@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 176,
-      "started_at": "2026-12-27T00:39:18+08:00",
-      "finished_at": "2026-12-27T00:39:50+08:00",
+      "started_at": "2026-12-27T16:45:13+08:00",
+      "finished_at": "2026-12-27T16:45:42+08:00",
       "latest_date": "202611",
       "total_cached_rows": 176,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 61,
-      "started_at": "2026-12-27T00:39:50+08:00",
-      "finished_at": "2026-12-27T00:39:51+08:00",
+      "started_at": "2026-12-27T16:45:42+08:00",
+      "finished_at": "2026-12-27T16:45:43+08:00",
       "latest_date": "20261225",
       "total_cached_rows": 5086,
       "source_details": {
@@ -484,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-27T12:01:22+08:00",
+  "updated_at": "2026-12-27T16:45:50+08:00",
   "overall_status": "partial",
-  "last_update_mode": "global"
+  "last_update_mode": "macro"
 }
