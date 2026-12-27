@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 176,
-      "started_at": "2026-12-27T16:45:13+08:00",
-      "finished_at": "2026-12-27T16:45:42+08:00",
+      "started_at": "2026-12-28T01:06:50+08:00",
+      "finished_at": "2026-12-28T01:07:12+08:00",
       "latest_date": "202611",
       "total_cached_rows": 176,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 61,
-      "started_at": "2026-12-27T16:45:42+08:00",
-      "finished_at": "2026-12-27T16:45:43+08:00",
+      "started_at": "2026-12-28T01:07:12+08:00",
+      "finished_at": "2026-12-28T01:07:14+08:00",
       "latest_date": "20261225",
       "total_cached_rows": 5086,
       "source_details": {
@@ -438,8 +438,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-27T00:39:51+08:00",
-      "finished_at": "2026-12-27T00:39:55+08:00",
+      "started_at": "2026-12-28T01:07:14+08:00",
+      "finished_at": "2026-12-28T01:07:17+08:00",
       "latest_date": "20261217",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -463,17 +463,17 @@
       "source": "东方财富行情中心代码列表"
     },
     "messages": {
-      "status": "partial",
-      "latest_date": "20261227",
-      "rows": 76778,
-      "cached_rows": 76778,
+      "status": "success",
+      "latest_date": "20261228",
+      "rows": 75106,
+      "cached_rows": 75106,
       "covered_stocks": 5565,
       "requested_stocks": 5565,
       "failed_stocks": 0,
       "coverage_rate": 1.0,
       "failed_symbols_sample": [],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "20261227: KeyError('代码')"
+      "error": null
     },
     "market_tracking": {
       "status": "success",
@@ -484,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-27T16:45:50+08:00",
+  "updated_at": "2026-12-28T01:22:16+08:00",
   "overall_status": "partial",
-  "last_update_mode": "macro"
+  "last_update_mode": "evening"
 }
