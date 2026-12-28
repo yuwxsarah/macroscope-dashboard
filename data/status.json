@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 176,
-      "started_at": "2026-12-29T05:07:08+08:00",
-      "finished_at": "2026-12-29T05:07:26+08:00",
+      "started_at": "2026-12-29T05:28:15+08:00",
+      "finished_at": "2026-12-29T05:28:38+08:00",
       "latest_date": "202611",
       "total_cached_rows": 176,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 62,
-      "started_at": "2026-12-29T05:07:26+08:00",
-      "finished_at": "2026-12-29T05:07:27+08:00",
+      "started_at": "2026-12-29T05:28:38+08:00",
+      "finished_at": "2026-12-29T05:28:39+08:00",
       "latest_date": "20261228",
       "total_cached_rows": 5087,
       "source_details": {
@@ -80,8 +80,8 @@
     "market": {
       "status": "partial",
       "rows": 24496,
-      "started_at": "2026-12-29T03:25:59+08:00",
-      "finished_at": "2026-12-29T03:26:20+08:00",
+      "started_at": "2026-12-29T05:28:39+08:00",
+      "finished_at": "2026-12-29T05:29:00+08:00",
       "latest_date": "20261228",
       "total_cached_rows": 34497,
       "symbols": {
@@ -185,15 +185,15 @@
     "global_macro": {
       "status": "partial",
       "rows": 401,
-      "started_at": "2026-12-28T10:15:42+08:00",
-      "finished_at": "2026-12-28T10:16:31+08:00",
-      "latest_date": "20261222",
-      "total_cached_rows": 30932,
+      "started_at": "2026-12-29T05:29:00+08:00",
+      "finished_at": "2026-12-29T05:29:51+08:00",
+      "latest_date": "20261224",
+      "total_cached_rows": 30934,
       "source_details": {
         "DGS2": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261222",
+          "latest_date": "20261224",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -202,7 +202,7 @@
         "DGS10": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261222",
+          "latest_date": "20261224",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -218,7 +218,7 @@
             "WSHOSHO": "20261216",
             "WALCL": "20261216",
             "WDTGAL": "20261216",
-            "RRPONTSYD": "20261224"
+            "RRPONTSYD": "20261228"
           },
           "input_sources": {
             "WSHOSHO": "Federal Reserve H.4.1 fallback",
@@ -269,8 +269,8 @@
         }
       },
       "latest_by_series": {
-        "DGS2": "20261222",
-        "DGS10": "20261222",
+        "DGS2": "20261224",
+        "DGS10": "20261224",
         "NET_USD_LIQUIDITY_SOMA": "20261216",
         "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20261216",
         "PCE_YOY": "20260701",
@@ -279,13 +279,13 @@
         "US_PMI_SERVICES": "20261201"
       },
       "note": "DGS2/DGS10独立抓取；美元净流动性支持官方备用源；PCE同比来自BEA NIPA 2.8.4，联邦基金利率来自美联储H.15；美国PMI为S&P Global制造业与服务业公开样本。",
-      "cached_rows": 30932
+      "cached_rows": 30934
     },
     "valuation": {
       "status": "success",
       "rows": 9845,
-      "started_at": "2026-12-29T03:26:20+08:00",
-      "finished_at": "2026-12-29T03:27:01+08:00",
+      "started_at": "2026-12-29T05:29:51+08:00",
+      "finished_at": "2026-12-29T05:30:35+08:00",
       "latest_date": "20261228",
       "total_cached_rows": 28747,
       "indices": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-29T03:27:01+08:00",
-      "finished_at": "2026-12-29T03:27:01+08:00",
+      "started_at": "2026-12-29T05:30:35+08:00",
+      "finished_at": "2026-12-29T05:30:35+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -438,8 +438,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-29T05:07:27+08:00",
-      "finished_at": "2026-12-29T05:07:30+08:00",
+      "started_at": "2026-12-29T05:30:35+08:00",
+      "finished_at": "2026-12-29T05:30:38+08:00",
       "latest_date": "20261223",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -448,8 +448,8 @@
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-29T03:27:01+08:00",
-      "finished_at": "2026-12-29T03:27:01+08:00",
+      "started_at": "2026-12-29T05:30:35+08:00",
+      "finished_at": "2026-12-29T05:30:35+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 63,
       "skipped": true,
@@ -484,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-29T05:21:13+08:00",
+  "updated_at": "2026-12-29T05:44:21+08:00",
   "overall_status": "partial",
-  "last_update_mode": "evening"
+  "last_update_mode": "all"
 }
