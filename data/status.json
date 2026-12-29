@@ -4,8 +4,8 @@
     "macro": {
       "status": "partial",
       "rows": 176,
-      "started_at": "2026-12-30T02:17:53+08:00",
-      "finished_at": "2026-12-30T02:18:13+08:00",
+      "started_at": "2026-12-30T02:45:36+08:00",
+      "finished_at": "2026-12-30T02:45:58+08:00",
       "latest_date": "202611",
       "total_cached_rows": 176,
       "source_details": {
@@ -47,8 +47,8 @@
     "liquidity": {
       "status": "partial",
       "rows": 62,
-      "started_at": "2026-12-30T02:18:13+08:00",
-      "finished_at": "2026-12-30T02:18:15+08:00",
+      "started_at": "2026-12-30T02:45:58+08:00",
+      "finished_at": "2026-12-30T02:45:59+08:00",
       "latest_date": "20261229",
       "total_cached_rows": 5088,
       "source_details": {
@@ -80,8 +80,8 @@
     "market": {
       "status": "partial",
       "rows": 24510,
-      "started_at": "2026-12-29T23:50:26+08:00",
-      "finished_at": "2026-12-29T23:50:48+08:00",
+      "started_at": "2026-12-30T02:45:59+08:00",
+      "finished_at": "2026-12-30T02:46:20+08:00",
       "latest_date": "20261229",
       "total_cached_rows": 34511,
       "symbols": {
@@ -185,8 +185,8 @@
     "global_macro": {
       "status": "partial",
       "rows": 401,
-      "started_at": "2026-12-29T12:17:04+08:00",
-      "finished_at": "2026-12-29T12:17:53+08:00",
+      "started_at": "2026-12-30T02:46:20+08:00",
+      "finished_at": "2026-12-30T02:47:08+08:00",
       "latest_date": "20261224",
       "total_cached_rows": 30936,
       "source_details": {
@@ -218,7 +218,7 @@
             "WSHOSHO": "20261223",
             "WALCL": "20261223",
             "WDTGAL": "20261223",
-            "RRPONTSYD": "20261228"
+            "RRPONTSYD": "20261229"
           },
           "input_sources": {
             "WSHOSHO": "Federal Reserve H.4.1 fallback",
@@ -284,8 +284,8 @@
     "valuation": {
       "status": "success",
       "rows": 9849,
-      "started_at": "2026-12-29T23:50:48+08:00",
-      "finished_at": "2026-12-29T23:51:32+08:00",
+      "started_at": "2026-12-30T02:47:08+08:00",
+      "finished_at": "2026-12-30T02:47:47+08:00",
       "latest_date": "20261229",
       "total_cached_rows": 28754,
       "indices": {
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-29T23:52:46+08:00",
-      "finished_at": "2026-12-29T23:52:46+08:00",
+      "started_at": "2026-12-30T02:47:47+08:00",
+      "finished_at": "2026-12-30T02:47:47+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -438,19 +438,22 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-30T02:18:15+08:00",
-      "finished_at": "2026-12-30T02:18:18+08:00",
+      "started_at": "2026-12-30T02:47:47+08:00",
+      "finished_at": "2026-12-30T02:47:51+08:00",
       "latest_date": "20261224",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
       "cached_rows": 300
     },
     "sentiment": {
-      "status": "failed",
+      "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-29T23:51:32+08:00",
-      "finished_at": "2026-12-29T23:52:46+08:00",
-      "error": "DataFetchError(\"A股实时行情失败: 东方财富沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 新浪沪深京A股实时行情: 当前AKShare版本无此接口 | 东方财富沪深A股分市场行情: DataFetchError('数据源返回空表')\")"
+      "started_at": "2026-12-30T02:47:47+08:00",
+      "finished_at": "2026-12-30T02:47:47+08:00",
+      "latest_date": "20261127",
+      "total_cached_rows": 63,
+      "skipped": true,
+      "note": "非A股交易时段，继续展示上一次成功快照。"
     },
     "a_share_universe": {
       "status": "success",
@@ -462,8 +465,8 @@
     "messages": {
       "status": "success",
       "latest_date": "20261230",
-      "rows": 79949,
-      "cached_rows": 79949,
+      "rows": 79948,
+      "cached_rows": 79948,
       "covered_stocks": 5565,
       "requested_stocks": 5565,
       "failed_stocks": 0,
@@ -481,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-30T02:31:51+08:00",
+  "updated_at": "2026-12-30T03:02:27+08:00",
   "overall_status": "partial",
-  "last_update_mode": "evening"
+  "last_update_mode": "all"
 }
