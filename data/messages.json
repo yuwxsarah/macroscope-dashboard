@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 05:43:08+08:00",
+  "updated_at": "2026-12-29 13:45:41+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -109,12 +109,68 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-dce198f9d7624894",
+      "category": "重大新闻",
+      "title": "瑶芯微港股首日高开，公开发售超购逾3370倍 上市首日开盘即翻倍，报52.80港元。 7 1726 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103511205.html",
+      "published_at": "2026-12-29",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-38d7c43aed059e1a",
+      "category": "重大新闻",
+      "title": "A股四大股指集体高开，能源金属板块活跃 盘面上，能源金属、染料、半导体板块开盘活跃。 3090 4小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103511013.html",
+      "published_at": "2026-12-29",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d3c74348059cb209",
+      "category": "重大新闻",
+      "title": "盘前必读丨南京发行Token券；摩尔线程拟发布多款AI新产品 机构认为，A股震荡筑底，等待1月中下旬催化窗口。 5 24325 5小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103510743.html",
+      "published_at": "2026-12-29",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-b05b4005c75e78f7",
       "category": "重大新闻",
       "title": "科技与红利反复博弈的2026：电子让出市值头名，银行股闷声反超 在预期转向之后，科技的估值收缩速度并不亚于扩张。全年的数字变化记录下市场摆动的轨迹，无论是成长还",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103510217.html",
+      "published_at": "2026-12-29",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-6f7e2f31d1d60553",
+      "category": "重大新闻",
+      "title": "晚间公告丨12月28日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 5 29502 昨天 18:45",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103510138.html",
       "published_at": "2026-12-29",
       "symbols": [
         "A股"
@@ -1731,62 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-792debc8ab43f6ff",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月21日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 24945 昨天 19:15",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103499888.html",
-      "published_at": "2026-12-22",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-5c2ebcd2994929c4",
-      "category": "重大新闻",
-      "title": "智谱、Minimax连续暴涨，都是沾了Anthropic的光？｜市场观察 Anthropic翻倍带动全球大模型个股上涨。 6 2439 昨天 18:54",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103499913.html",
-      "published_at": "2026-12-22",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-6fb729c7bf9f704c",
-      "category": "重大新闻",
-      "title": "创业板指涨0.24%，量子科技概念活跃 盘面上，AI安全、网络安全概念走强。 1912 1小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103498858.html",
-      "published_at": "2026-12-21",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-c71aa2bfe28e010f",
-      "category": "重大新闻",
-      "title": "盘前必读丨证监会召开专家企业家座谈会；韩文秀最新发声 机构认为，短期行情更偏向震荡轮动、结构性再平衡。 28293 3小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103498538.html",
-      "published_at": "2026-12-21",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-29 05:43:08+08:00",
+  "last_checked_at": "2026-12-29 13:45:41+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 76894,
+    "rows": 77121,
     "covered_stocks": 5565,
     "requested_stocks": 5565,
     "failed_stocks": 0,
     "coverage_rate": 1.0,
-    "news_symbols_with_items": 5528,
-    "notice_rows": 39539,
-    "stock_news_rows": 37355,
+    "news_symbols_with_items": 5531,
+    "notice_rows": 39551,
+    "stock_news_rows": 37570,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }

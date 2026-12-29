@@ -465,8 +465,8 @@
     "messages": {
       "status": "success",
       "latest_date": "20261229",
-      "rows": 76894,
-      "cached_rows": 76894,
+      "rows": 77121,
+      "cached_rows": 77121,
       "covered_stocks": 5565,
       "requested_stocks": 5565,
       "failed_stocks": 0,
@@ -484,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-29T12:18:04+08:00",
+  "updated_at": "2026-12-29T13:45:49+08:00",
   "overall_status": "partial",
   "last_update_mode": "global"
 }
