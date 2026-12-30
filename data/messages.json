@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 03:01:15+08:00",
+  "updated_at": "2026-12-30 12:44:59+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -108,6 +108,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-5cf3887ed7959397",
+      "category": "重大新闻",
+      "title": "A股四大指数集体低开，小家电、旅游等板块逆势活跃 盘面上，贵金属、半导体、黄金珠宝等板块调整。 6 2315 3小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103512958.html",
+      "published_at": "2026-12-30",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-5cf13116672bfc7b",
+      "category": "重大新闻",
+      "title": "盘前必读丨事关稳市！国务院国资委重磅发声；2027年“国补”政策来了 机构认为，市场短期有望止跌企稳，关注量能变化。 7 31951 4小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103512703.html",
+      "published_at": "2026-12-30",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d2950aa8e9676bec",
+      "category": "重大新闻",
+      "title": "多方合力稳市！国资委部署央企稳市，部分上市国企已出手回购 在分析人士看来，明确完善稳市机制，需要国资和金融监管部门等各方发挥合力。 27487 昨天 22:03",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103512518.html",
+      "published_at": "2026-12-30",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-4ed33dadd1b6023f",
+      "category": "重大新闻",
+      "title": "160只个股跌入“1元区”，国资委出手促央企回购增持 目前的低价股（股价低于2元）中，房地产以30只居首，建筑装饰、钢铁分列其后，央国企阵营也已达到70只。 4",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103512392.html",
+      "published_at": "2026-12-30",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-9ae5e4a29345a09d",
+      "category": "重大新闻",
+      "title": "券业2026：并购重组陆续落地，后续整合成为新看点 这一年里，头部券商强强联合、中小机构整合求变，监管对打造一流投资银行再划定明确要求。 7709 昨天 20:",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103512330.html",
+      "published_at": "2026-12-30",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-d2950aa8e9676bec",
       "category": "重大新闻",
@@ -1717,76 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-c0b95f55383ef280",
-      "category": "重大新闻",
-      "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账 部分公司是上市以来首次推出三季报分红，还有公司曾修订分配预案，提高了每股派现金额。 2284 1小",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103502160.html",
-      "published_at": "2026-12-22",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-d1062bd82c8480fd",
-      "category": "重大新闻",
-      "title": "从数倍暴涨到“A字”回撤，存储板块明年或将结构性分化 从 \"印钞机\"行情到“A字”估值回撤 1850 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103502068.html",
-      "published_at": "2026-12-22",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-7cfc8a330357f78a",
-      "category": "重大新闻",
-      "title": "月内16家机构受罚，年内500余家机构注销，私募行业年末监管动作频频 临近年末，劣质私募加速离场，行业分化或仍将持续 1943 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103502081.html",
-      "published_at": "2026-12-22",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-62ae604b489ab73a",
-      "category": "重大新闻",
-      "title": "A股四大指数集体低开，减肥药、转基因概念股表现活跃 贵金属、汽车整车、半导体板块走低。 2935 3小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103500699.html",
-      "published_at": "2026-12-22",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-5a68a372afe7bd9c",
-      "category": "重大新闻",
-      "title": "盘前必读丨美股四连阳，Anthropic入指首日重挫；佰维存储被科创50ETF华夏举牌 机构认为，年底指数仍以横盘震荡为主。 8 23302 5小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103500511.html",
-      "published_at": "2026-12-22",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-30 03:01:15+08:00",
+  "last_checked_at": "2026-12-30 12:44:59+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 79948,
+    "rows": 80079,
     "covered_stocks": 5565,
     "requested_stocks": 5565,
     "failed_stocks": 0,
     "coverage_rate": 1.0,
     "news_symbols_with_items": 5545,
-    "notice_rows": 41868,
-    "stock_news_rows": 38080,
+    "notice_rows": 41905,
+    "stock_news_rows": 38174,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
