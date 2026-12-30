@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 23:46:31+08:00",
+  "updated_at": "2026-12-31 00:54:38+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -111,6 +111,76 @@
     {
       "id": "auto-yicai-b896748fe1be6148",
       "category": "重大新闻",
+      "title": "重整、易主、并购均未奏效，*ST利源上市16年后锁定面值退市 已经连续17个交易日均低于1元，即便后续3个交易日连续涨停也难以改变退市结局。 1602 昨天 2",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103514385.html",
+      "published_at": "2026-12-31",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-69108e92d7e87f76",
+      "category": "重大新闻",
+      "title": "违规占款近17亿还没还，ST联光大股东又曝20亿违规担保 上市25年之后，ST联光在今年首度“戴帽”。 4640 昨天 22:26",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103514355.html",
+      "published_at": "2026-12-31",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-baaa938a72e35c6c",
+      "category": "重大新闻",
+      "title": "31省A股市值年度盘点：16省破万亿，北京居首、上海科创板第一 红利板块市值的增长使得北京的市值，下半年逆势增长。 9476 昨天 19:51",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103514162.html",
+      "published_at": "2026-12-31",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-fc9bce5eb52ece8e",
+      "category": "重大新闻",
+      "title": "试点扩容、T类份额落地，基金投顾从“拿牌”走向“留客” 基金投顾离真正的买方时代还有多远 2253 昨天 19:37",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103514109.html",
+      "published_at": "2026-12-31",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-da1c13a7b69043bc",
+      "category": "重大新闻",
+      "title": "美联储加息预期叠加年末“挤兑”，现货黄金退守3500美元关口 现货黄金在美联储会议纪要公布前夕延续弱势，12月30日收跌最低下探至3530美元/盎司，连续三个交",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103514104.html",
+      "published_at": "2026-12-31",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-b896748fe1be6148",
+      "category": "重大新闻",
       "title": "重整、易主、并购均未奏效，*ST利源上市16年后锁定面值退市 已经连续17个交易日均低于1元，即便后续3个交易日连续涨停也难以改变退市结局。 982 1小时前",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
@@ -157,20 +227,6 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103514109.html",
-      "published_at": "2026-12-30",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-da1c13a7b69043bc",
-      "category": "重大新闻",
-      "title": "美联储加息预期叠加年末“挤兑”，现货黄金退守3500美元关口 现货黄金在美联储会议纪要公布前夕延续弱势，12月30日收跌最低下探至3530美元/盎司，连续三个交",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103514104.html",
       "published_at": "2026-12-30",
       "symbols": [
         "A股"
@@ -1731,62 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-7f0f6aa1e128db01",
-      "category": "重大新闻",
-      "title": "盘前必读丨中国半导体行业协会发表声明；京东宣布向追觅注资 机构认为，看好科技和周期，建议从资产效率提升方向寻找周期龙头。 29843 4小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103502382.html",
-      "published_at": "2026-12-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f97f7c9133f65e31",
-      "category": "重大新闻",
-      "title": "未来20·2026 A股上市公司成长力年会：从价值发现迈向生态赋能，共探穿越周期新路径 8050 昨天 23:46",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103502293.html",
-      "published_at": "2026-12-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-b9c0a3854b5ece93",
-      "category": "重大新闻",
-      "title": "深度追踪｜中昊芯英财务异常早有迹象，两上市“金主”深陷 “天普股份控制权转让案”的波及名单，又增加了两家上市公司——科德教育（300192.SZ）和艾布鲁（30",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103502270.html",
-      "published_at": "2026-12-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f97f7c9133f65e31",
-      "category": "重大新闻",
-      "title": "未来20·2026 A股上市公司成长力年会：从价值发现迈向生态赋能，共探穿越周期新路径 2563 昨天 23:46",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103502293.html",
-      "published_at": "2026-12-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-30 23:46:31+08:00",
+  "last_checked_at": "2026-12-31 00:54:38+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 73968,
+    "rows": 78015,
     "covered_stocks": 5565,
     "requested_stocks": 5565,
     "failed_stocks": 0,
     "coverage_rate": 1.0,
-    "news_symbols_with_items": 5541,
-    "notice_rows": 34915,
-    "stock_news_rows": 39053,
+    "news_symbols_with_items": 5529,
+    "notice_rows": 39670,
+    "stock_news_rows": 38345,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
