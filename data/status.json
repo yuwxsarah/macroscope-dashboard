@@ -79,9 +79,9 @@
     },
     "market": {
       "status": "partial",
-      "rows": 24524,
-      "started_at": "2026-12-31T02:24:03+08:00",
-      "finished_at": "2026-12-31T02:24:27+08:00",
+      "rows": 24526,
+      "started_at": "2026-12-31T10:52:25+08:00",
+      "finished_at": "2026-12-31T10:52:47+08:00",
       "latest_date": "20261230",
       "total_cached_rows": 34525,
       "symbols": {
@@ -171,12 +171,12 @@
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1713,
+          "rows": 1714,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1713,
+          "rows": 1714,
           "source": "Yahoo Finance / yfinance"
         }
       },
@@ -184,16 +184,16 @@
     },
     "global_macro": {
       "status": "partial",
-      "rows": 401,
-      "started_at": "2026-12-31T02:24:27+08:00",
-      "finished_at": "2026-12-31T02:25:15+08:00",
-      "latest_date": "20261228",
-      "total_cached_rows": 30938,
+      "rows": 78,
+      "started_at": "2026-12-31T10:52:47+08:00",
+      "finished_at": "2026-12-31T10:53:36+08:00",
+      "latest_date": "20261229",
+      "total_cached_rows": 30940,
       "source_details": {
         "DGS2": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261228",
+          "latest_date": "20261229",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -202,7 +202,7 @@
         "DGS10": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261228",
+          "latest_date": "20261229",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -245,13 +245,11 @@
         },
         "PCE_YOY": {
           "status": "failed",
-          "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+          "error": "DataFetchError('PCE与联邦基金利率均抓取失败: {\\'PCE_YOY\\': {\\'status\\': \\'failed\\', \\'error\\': \"JSONDecodeError(\\'Expecting value: line 1 column 1 (char 0)\\')\"}, \\'FEDFUNDS\\': {\\'status\\': \\'failed\\', \\'error\\': \"DataFetchError(\\'美联储H.15没有返回CSV\\')\"}}')"
         },
         "FEDFUNDS": {
-          "status": "success",
-          "rows": 323,
-          "latest_date": "20261101",
-          "source": "美联储H.15月度数据包"
+          "status": "failed",
+          "error": "DataFetchError('PCE与联邦基金利率均抓取失败: {\\'PCE_YOY\\': {\\'status\\': \\'failed\\', \\'error\\': \"JSONDecodeError(\\'Expecting value: line 1 column 1 (char 0)\\')\"}, \\'FEDFUNDS\\': {\\'status\\': \\'failed\\', \\'error\\': \"DataFetchError(\\'美联储H.15没有返回CSV\\')\"}}')"
         },
         "US_PMI_MANUFACTURING": {
           "status": "success",
@@ -269,8 +267,8 @@
         }
       },
       "latest_by_series": {
-        "DGS2": "20261228",
-        "DGS10": "20261228",
+        "DGS2": "20261229",
+        "DGS10": "20261229",
         "NET_USD_LIQUIDITY_SOMA": "20261223",
         "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20261223",
         "PCE_YOY": "20260701",
@@ -279,7 +277,7 @@
         "US_PMI_SERVICES": "20261201"
       },
       "note": "DGS2/DGS10独立抓取；美元净流动性支持官方备用源；PCE同比来自BEA NIPA 2.8.4，联邦基金利率来自美联储H.15；美国PMI为S&P Global制造业与服务业公开样本。",
-      "cached_rows": 30938
+      "cached_rows": 30940
     },
     "valuation": {
       "status": "success",
@@ -396,8 +394,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-31T02:26:03+08:00",
-      "finished_at": "2026-12-31T02:26:03+08:00",
+      "started_at": "2026-12-31T10:53:36+08:00",
+      "finished_at": "2026-12-31T10:53:36+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -484,7 +482,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-31T02:42:20+08:00",
+  "updated_at": "2026-12-31T10:53:48+08:00",
   "overall_status": "partial",
-  "last_update_mode": "all"
+  "last_update_mode": "global"
 }
