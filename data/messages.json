@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 00:17:30+08:00",
+  "updated_at": "2027-01-02 01:16:44+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2027-01-02 00:17:30+08:00",
+  "last_checked_at": "2027-01-02 01:16:44+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 81836,
+    "rows": 79992,
     "covered_stocks": 5565,
     "requested_stocks": 5565,
     "failed_stocks": 0,
     "coverage_rate": 1.0,
-    "news_symbols_with_items": 5548,
-    "notice_rows": 44234,
-    "stock_news_rows": 37602,
+    "news_symbols_with_items": 5541,
+    "notice_rows": 42391,
+    "stock_news_rows": 37601,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
