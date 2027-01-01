@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 13:09:51+08:00",
+  "updated_at": "2027-01-02 00:17:30+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -109,6 +109,76 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-ea73a0e040469ddf",
+      "category": "重大新闻",
+      "title": "晓数点丨券商1月金股出炉，涉及消费、半导体等领域 美的集团最受机构青睐，入围了4家券商的推荐名单。 5 4981 昨天 13:56",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103516404.html",
+      "published_at": "2027-01-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-35de130927121b63",
+      "category": "重大新闻",
+      "title": "从万福生科到晶华微，中国证券市场先行赔付制度“十年铸剑” 对比第一例万福生科案和最近的晶华微案，可以看到先行赔付制度十多年的巨大跨越。 6965 2026-12",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103516197.html",
+      "published_at": "2027-01-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-9eed824c40766390",
+      "category": "重大新闻",
+      "title": "从“首发扩募”走向“平台整合”，REITs合并指引落地 合并涉及的是基金层面的主体整合。 5 5415 2026-12-31 22:04",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103516189.html",
+      "published_at": "2027-01-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-1c140c1de1013e39",
+      "category": "重大新闻",
+      "title": "外资展望2027：AI资本开支增速见顶回落，权益市场定价逻辑生变 2027年AI仍是全球增长与权益市场的共同主线，但市场关注点正从资本开支规模转向投资回报、盈利",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103515987.html",
+      "published_at": "2027-01-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-fd8af487e814d1f7",
+      "category": "重大新闻",
+      "title": "晚间公告丨12月31日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 36787 2026-12-31 18:42",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103515898.html",
+      "published_at": "2027-01-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-35de130927121b63",
       "category": "重大新闻",
       "title": "从万福生科到晶华微，中国证券市场先行赔付制度“十年铸剑” 对比第一例万福生科案和最近的晶华微案，可以看到先行赔付制度十多年的巨大跨越。 5105 昨天 22:5",
@@ -129,20 +199,6 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103516189.html",
-      "published_at": "2027-01-01",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-1c140c1de1013e39",
-      "category": "重大新闻",
-      "title": "外资展望2027：AI资本开支增速见顶回落，权益市场定价逻辑生变 2027年AI仍是全球增长与权益市场的共同主线，但市场关注点正从资本开支规模转向投资回报、盈利",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103515987.html",
       "published_at": "2027-01-01",
       "symbols": [
         "A股"
@@ -1731,62 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-a925f4797c6892d4",
-      "category": "重大新闻",
-      "title": "深度追踪|采购加投资输血近6亿，艾布鲁精准扮演中昊芯英“关键先生”？ 第一财经记者调查发现，艾布鲁与中昊芯英之间资金往来有诸多令人不解之处——投资款为何“迟到”",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103506051.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-778835b8b5e0e6f3",
-      "category": "重大新闻",
-      "title": "上交所优化REITs发行交易机制，配套推进REITs ETF、纳入沪深港通 “推动市场从‘重发行’向‘发行与持续运营并重’转变。” 1602 昨天 22:57",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103506056.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-fa048a98566f4e8d",
-      "category": "重大新闻",
-      "title": "从“谁又翻倍”到“八成还亏着”，主动权益基金的冰火一年 冠军悬念渐明，基金排名战为何不再是年末焦点 2346 昨天 20:35",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103505805.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-6da5f6e3ed490de8",
-      "category": "重大新闻",
-      "title": "主力资金净流出、ETF持续吸筹，A股资金分化释放何种信号 触发反弹的条件有哪些？ 2501 昨天 20:31",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103505892.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2027-01-01 13:09:51+08:00",
+  "last_checked_at": "2027-01-02 00:17:30+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 82387,
+    "rows": 81836,
     "covered_stocks": 5565,
     "requested_stocks": 5565,
     "failed_stocks": 0,
     "coverage_rate": 1.0,
-    "news_symbols_with_items": 5549,
-    "notice_rows": 44235,
-    "stock_news_rows": 38152,
+    "news_symbols_with_items": 5548,
+    "notice_rows": 44234,
+    "stock_news_rows": 37602,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
