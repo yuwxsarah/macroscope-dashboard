@@ -80,8 +80,8 @@
     "market": {
       "status": "partial",
       "rows": 24538,
-      "started_at": "2027-01-01T02:38:34+08:00",
-      "finished_at": "2027-01-01T02:38:57+08:00",
+      "started_at": "2027-01-01T10:55:50+08:00",
+      "finished_at": "2027-01-01T10:56:11+08:00",
       "latest_date": "20261231",
       "total_cached_rows": 34537,
       "symbols": {
@@ -185,15 +185,15 @@
     "global_macro": {
       "status": "partial",
       "rows": 401,
-      "started_at": "2027-01-01T02:38:57+08:00",
-      "finished_at": "2027-01-01T02:39:45+08:00",
-      "latest_date": "20261229",
-      "total_cached_rows": 30940,
+      "started_at": "2027-01-01T10:56:11+08:00",
+      "finished_at": "2027-01-01T10:56:59+08:00",
+      "latest_date": "20261230",
+      "total_cached_rows": 30944,
       "source_details": {
         "DGS2": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261229",
+          "latest_date": "20261230",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -202,7 +202,7 @@
         "DGS10": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261229",
+          "latest_date": "20261230",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=15)\"))"
@@ -211,13 +211,13 @@
         "USD_LIQUIDITY": {
           "status": "success",
           "rows": 2,
-          "latest_date": "20261223",
+          "latest_date": "20261230",
           "source": "美联储H.4.1 / 纽约联储逆回购API（FRED备用）",
           "formula": "SOMA口径=WSHOSHO-WDTGAL-RRPONTSYD；总资产口径=WALCL-WDTGAL-RRPONTSYD；统一换算为万亿美元",
           "input_latest_dates": {
-            "WSHOSHO": "20261223",
-            "WALCL": "20261223",
-            "WDTGAL": "20261223",
+            "WSHOSHO": "20261230",
+            "WALCL": "20261230",
+            "WDTGAL": "20261230",
             "RRPONTSYD": "20261231"
           },
           "input_sources": {
@@ -269,17 +269,17 @@
         }
       },
       "latest_by_series": {
-        "DGS2": "20261229",
-        "DGS10": "20261229",
-        "NET_USD_LIQUIDITY_SOMA": "20261223",
-        "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20261223",
+        "DGS2": "20261230",
+        "DGS10": "20261230",
+        "NET_USD_LIQUIDITY_SOMA": "20261230",
+        "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20261230",
         "PCE_YOY": "20260701",
         "FEDFUNDS": "20261101",
         "US_PMI_MANUFACTURING": "20261201",
         "US_PMI_SERVICES": "20261201"
       },
       "note": "DGS2/DGS10独立抓取；美元净流动性支持官方备用源；PCE同比来自BEA NIPA 2.8.4，联邦基金利率来自美联储H.15；美国PMI为S&P Global制造业与服务业公开样本。",
-      "cached_rows": 30940
+      "cached_rows": 30944
     },
     "valuation": {
       "status": "success",
@@ -396,8 +396,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2027-01-01T02:40:35+08:00",
-      "finished_at": "2027-01-01T02:40:35+08:00",
+      "started_at": "2027-01-01T10:56:59+08:00",
+      "finished_at": "2027-01-01T10:56:59+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -484,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2027-01-01T02:56:11+08:00",
+  "updated_at": "2027-01-01T10:57:10+08:00",
   "overall_status": "partial",
-  "last_update_mode": "all"
+  "last_update_mode": "global"
 }
