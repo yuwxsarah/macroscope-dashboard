@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 01:38:00+08:00",
+  "updated_at": "2027-01-02 02:44:26+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "06:20",
@@ -111,6 +111,76 @@
     {
       "id": "auto-yicai-ea73a0e040469ddf",
       "category": "重大新闻",
+      "title": "晓数点丨券商1月金股出炉，涉及消费、半导体等领域 美的集团最受机构青睐，入围了4家券商的推荐名单。 5 5477 昨天 13:56",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103516404.html",
+      "published_at": "2027-01-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-35de130927121b63",
+      "category": "重大新闻",
+      "title": "从万福生科到晶华微，中国证券市场先行赔付制度“十年铸剑” 对比第一例万福生科案和最近的晶华微案，可以看到先行赔付制度十多年的巨大跨越。 7306 2026-12",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103516197.html",
+      "published_at": "2027-01-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-9eed824c40766390",
+      "category": "重大新闻",
+      "title": "从“首发扩募”走向“平台整合”，REITs合并指引落地 合并涉及的是基金层面的主体整合。 5 5725 2026-12-31 22:04",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103516189.html",
+      "published_at": "2027-01-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-1c140c1de1013e39",
+      "category": "重大新闻",
+      "title": "外资展望2027：AI资本开支增速见顶回落，权益市场定价逻辑生变 2027年AI仍是全球增长与权益市场的共同主线，但市场关注点正从资本开支规模转向投资回报、盈利",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103515987.html",
+      "published_at": "2027-01-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-fd8af487e814d1f7",
+      "category": "重大新闻",
+      "title": "晚间公告丨12月31日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 37345 2026-12-31 18:42",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103515898.html",
+      "published_at": "2027-01-02",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-ea73a0e040469ddf",
+      "category": "重大新闻",
       "title": "晓数点丨券商1月金股出炉，涉及消费、半导体等领域 美的集团最受机构青睐，入围了4家券商的推荐名单。 5 4981 昨天 13:56",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
@@ -143,20 +213,6 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103516189.html",
-      "published_at": "2027-01-02",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-1c140c1de1013e39",
-      "category": "重大新闻",
-      "title": "外资展望2027：AI资本开支增速见顶回落，权益市场定价逻辑生变 2027年AI仍是全球增长与权益市场的共同主线，但市场关注点正从资本开支规模转向投资回报、盈利",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103515987.html",
       "published_at": "2027-01-02",
       "symbols": [
         "A股"
@@ -1731,62 +1787,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-039cc35e9022b685",
-      "category": "重大新闻",
-      "title": "调整 2625 6小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103507338.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-a787eddd10160440",
-      "category": "重大新闻",
-      "title": "中一签浮盈约11.7万！新股羲禾科技上市首日高开263% 羲禾科技专注于硅光集成技术的研发及商业化，主要产品为高性能硅光集成芯片。 6 3741 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103506539.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-89cf36dab65c6d09",
-      "category": "重大新闻",
-      "title": "A股四大指数集体低开，稀土、网络安全板块逆势活跃 盘面上，数字经济、存储芯片等板块走低。 6 4144 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103506457.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-475dd3992fdc015c",
-      "category": "重大新闻",
-      "title": "盘前必读丨潘功胜与吴清举行会谈；央行今日开展2000亿元MLF操作 机构认为，先看量再看价，市场需要主线拉动量能回升才能确定底部。 5 28727 4小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103506238.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1836,17 +1836,17 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2027-01-02 01:38:00+08:00",
+  "last_checked_at": "2027-01-02 02:44:26+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 79994,
+    "rows": 79993,
     "covered_stocks": 5565,
     "requested_stocks": 5565,
     "failed_stocks": 0,
     "coverage_rate": 1.0,
     "news_symbols_with_items": 5541,
     "notice_rows": 42391,
-    "stock_news_rows": 37603,
+    "stock_news_rows": 37602,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
