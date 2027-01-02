@@ -465,15 +465,15 @@
     "messages": {
       "status": "partial",
       "latest_date": "20270102",
-      "rows": 79994,
-      "cached_rows": 79994,
+      "rows": 78392,
+      "cached_rows": 78392,
       "covered_stocks": 5565,
       "requested_stocks": 5565,
       "failed_stocks": 0,
       "coverage_rate": 1.0,
       "failed_symbols_sample": [],
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "20270102: KeyError('代码')"
+      "error": "20270102: KeyError('代码')；20261222: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))"
     },
     "market_tracking": {
       "status": "success",
@@ -484,7 +484,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2027-01-02T10:47:49+08:00",
+  "updated_at": "2027-01-02T12:40:30+08:00",
   "overall_status": "partial",
   "last_update_mode": "global"
 }
